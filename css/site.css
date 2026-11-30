@@ -415,6 +415,17 @@ h3 {
     color: var(--fg-muted);
     max-width: 30ch;
 }
+/* Problem-then-outcome cards (Win, 11/30): the problem line reads first, in full-strength text. */
+.metric__problem {
+    display: block;
+    color: var(--fg);
+    font-weight: 500;
+    margin-bottom: 0.4em;
+}
+.on-ink .metric__problem,
+.on-olive .metric__problem {
+    color: var(--vellum);
+}
 
 /* ---------- 8. PROBLEM CARDS ---------- */
 .cards {
