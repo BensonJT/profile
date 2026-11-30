@@ -600,6 +600,17 @@ h2 {
     margin-top: 1.2rem;
     max-width: 52rem;
 }
+@media (max-width: 560px) {
+    .proof__grid {
+        grid-template-columns: 1fr;
+    }
+}
+.stat__p {
+    display: block;
+    color: var(--charcoal);
+    font-weight: 500;
+    margin-bottom: 0.4em;
+}
 .proof__ai .stat__l {
     max-width: 24rem;
 }
