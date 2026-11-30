@@ -71,25 +71,25 @@
                     <button class="tl__stop" role="tab" data-period="forester">
                         <span class="tl__when">Process modeling product</span>
                         <span class="tl__what">Forester</span>
-                        <span class="tl__num">6 diagram languages, 1 model</span>
+                        <span class="tl__num">1 process model, 6 standard diagrams</span>
                     </button>
 
                     <button class="tl__stop" role="tab" data-period="meridian">
                         <span class="tl__when">Paid client system</span>
                         <span class="tl__what">Meridian</span>
-                        <span class="tl__num">7h &rarr; 4h nightly</span>
+                        <span class="tl__num">Nightly run: 7 hours &rarr; 4</span>
                     </button>
 
                     <button class="tl__stop" role="tab" data-period="work-sample">
                         <span class="tl__when">Work sample, public</span>
                         <span class="tl__what">Data migration</span>
-                        <span class="tl__num">Do not proceed: 7 of 13 fields fail</span>
+                        <span class="tl__num">Scorecard said go; 7 of 13 fields failed</span>
                     </button>
 
                     <button class="tl__stop" role="tab" data-period="adoptiscope">
                         <span class="tl__when">Change diagnostic, in testing</span>
                         <span class="tl__what">AdoptiScope</span>
-                        <span class="tl__num">134 of 134 values match</span>
+                        <span class="tl__num">134 of 134 results match in Excel and Sheets</span>
                     </button>
                     <button class="tl__stop" role="tab" data-period="benson-academy">
                         <span class="tl__when">GenAI content pipeline</span>
@@ -103,19 +103,19 @@
                     <button class="tl__stop" role="tab" data-period="fit-analyzer">
                         <span class="tl__when">AI evaluation, daily use</span>
                         <span class="tl__what">Fit Analyzer</span>
-                        <span class="tl__num">0.955 AUC held out</span>
+                        <span class="tl__num">Picks the stronger match 95% of the time</span>
                     </button>
 
                     <button class="tl__stop" role="tab" data-period="sheets-decomposer">
                         <span class="tl__when">Open-source utility</span>
                         <span class="tl__what">sheets_decomposer</span>
-                        <span class="tl__num">15 planted defects scored</span>
+                        <span class="tl__num">Documents a spreadsheet nobody understands</span>
                     </button>
 
                     <button class="tl__stop" role="tab" data-period="keystone">
                         <span class="tl__when">Context for AI agents</span>
                         <span class="tl__what">Keystone</span>
-                        <span class="tl__num">~3% loaded per task</span>
+                        <span class="tl__num">AI loads only the ~3% each task needs</span>
                     </button>
                 </div>
                 <div class="tl__bar">
@@ -149,7 +149,7 @@
                         </div>
                         <div>
                             <dt>Result</dt>
-                            <dd>One model produces 6 diagram languages and 35 metrics across 6 stakeholder lenses. Phase 1 is feature-complete and in use on a live client engagement.</dd>
+                            <dd>Describe a process once and get 6 standard diagrams and 35 measures for 6 different audiences, with contradictions flagged before anyone builds on them. Phase 1 is complete and in use on a live client engagement.</dd>
                         </div>
                     </dl>
                     <dl class="outcomes">
@@ -437,7 +437,7 @@
                         </div>
                         <div>
                             <dt>Result</dt>
-                            <dd>The fit models reach 0.955 AUC on employers held out of training. One AI judge passed its study; the other failed and is shown only as evidence. My calls outrank every model.</dd>
+                            <dd>On employers the models never saw in training, they rank a strong match above a weak one about 95% of the time (0.955 AUC). One AI judge passed a blind test against my own grades and is allowed to act; the other failed, so its scores are shown but never acted on. My calls outrank every model.</dd>
                         </div>
                     </dl>
                     <dl class="outcomes">
@@ -801,7 +801,7 @@
                         </div>
                         <div>
                             <dt>Result</dt>
-                            <dd>In daily use on the client&rsquo;s machine since August 2026. The nightly window fell from 7 hours to 4. A faster-looking rewrite measured 3.3&times; slower and stayed behind a flag.</dd>
+                            <dd>In daily use on the client&rsquo;s machine since August 2026. The overnight data run fell from 7 hours to 4. A rewrite that looked faster tested 3.3&times; slower, so it stays switched off.</dd>
                         </div>
                     </dl>
                     <dl class="outcomes">
@@ -1215,7 +1215,7 @@
                         </div>
                         <div>
                             <dt>Obstacle</dt>
-                            <dd>The summary scorecard said GO: 4.56&sigma; on carrier claims and 4.67&sigma; on beneficiary summary, both above the 4.5&sigma; target.</dd>
+                            <dd>The summary scorecard said GO: both data sets beat the quality target (4.56&sigma; and 4.67&sigma; against 4.5&sigma;).</dd>
                         </div>
                         <div>
                             <dt>Action</dt>
@@ -1223,7 +1223,7 @@
                         </div>
                         <div>
                             <dt>Result</dt>
-                            <dd>Recommended do not proceed as is: 7 of 13 claim fields fell below the 4.0&sigma; minimum, 4,777 claims appeared that the source never had, 159 beneficiary IDs vanished while 159 new ones appeared, and payments varied by about $470K. Good averages were hiding categorical failures.</dd>
+                            <dd>Recommended do not proceed as is: 7 of 13 claim fields failed the quality minimum, 4,777 claims appeared that the old system never had, 159 beneficiary IDs vanished while 159 new ones appeared, and payments differed by about $470K. Good averages were hiding real failures.</dd>
                         </div>
                     </dl>
                     <dl class="outcomes">
@@ -1349,7 +1349,7 @@
                         <div><dt>Situation</dt><dd>Change programs prescribe training and communication before they diagnose which barrier is actually holding adoption back.</dd></div>
                         <div><dt>Obstacle</dt><dd>My FIRST diagnostic method lived in hand-built spreadsheets. Every copy drifted, and Excel and Google Sheets each break formulas in their own ways.</dd></div>
                         <div><dt>Action</dt><dd>Turned the method into a product built from code, with Claude Code as developer under my direction. One program builds the workbook as a native Excel file and a native Google Sheet, verifies both, and writes its own user guide. AI built it and checks it; no AI runs inside it.</dd></div>
-                        <div><dt>Result</dt><dd>In testing. Every rule is checked three ways, and all 134 computed values match in both spreadsheet engines. Next: a paper pilot, tracing the worked examples through the user guide with the spreadsheets open.</dd></div>
+                        <div><dt>Result</dt><dd>In testing. Every rule is checked three ways, and all 134 calculated results come out the same in Excel and Google Sheets. Next: a paper pilot, tracing the worked examples through the user guide with the spreadsheets open.</dd></div>
                     </dl>
                     <dl class="outcomes">
                         <div><dt>134 / 134</dt><dd>Computed values that match in Excel and Google Sheets</dd></div>
@@ -1548,7 +1548,7 @@
                         </div>
                         <div>
                             <dt>Result</dt>
-                            <dd>A defect report, a queryable database, and a context file that turns an AI assistant into living documentation that cites the cell. The model never sees the data, and the checks were scored against planted defects before they were trusted.</dd>
+                            <dd>Turns the spreadsheet into a list of its errors, a searchable database, and a guide an AI assistant can answer questions from, citing the exact cell. The AI never sees the data itself, and the error checks had to find mistakes hidden on purpose in a test workbook before they were trusted.</dd>
                         </div>
                     </dl>
                     <dl class="outcomes">
