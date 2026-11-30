@@ -1917,6 +1917,43 @@ body {
         display: none;
     }
 }
+/* Systems cards: a one-line problem between the name and the outcome (Win, 11/30: problem, then outcome) */
+.tl__is {
+    font-size: var(--t-xs);
+    line-height: 1.45;
+    color: var(--fg);
+    font-weight: 500;
+    margin-top: 2px;
+}
+.tl__why {
+    font-size: var(--t-xs);
+    line-height: 1.45;
+    color: var(--fg-muted);
+    margin: var(--s-1) 0 var(--s-2);
+}
+.tl--cards .tl__when {
+    grid-row: span 4;
+}
+.tl--cards .tl__is,
+.tl--cards .tl__why,
+.tl--cards .tl__num {
+    grid-column: 2;
+}
+@media (min-width: 1000px) {
+    .tl--cards .tl__stop {
+        grid-template-rows: auto auto auto 1fr auto;
+        align-content: stretch;
+        padding: var(--s-4);
+    }
+    .tl--cards .tl__when {
+        grid-row: auto;
+    }
+    .tl--cards .tl__is,
+    .tl--cards .tl__why,
+    .tl--cards .tl__num {
+        grid-column: auto;
+    }
+}
 .sys__links {
     display: flex;
     flex-wrap: wrap;
