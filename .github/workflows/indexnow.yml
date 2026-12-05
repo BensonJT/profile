@@ -1,0 +1,43 @@
+# After each push to main: wait until GitHub Pages has published that commit, then tell IndexNow engines
+# (Bing and others) which pages changed. Changed = content fingerprint in data/site.json (scripts/indexnow.py).
+name: IndexNow
+
+on:
+    push:
+        branches: [main]
+        paths: ["data/site.json"]
+
+permissions:
+    contents: read
+    pages: read
+
+concurrency:
+    group: indexnow
+    cancel-in-progress: false
+
+jobs:
+    ping:
+        runs-on: ubuntu-latest
+        timeout-minutes: 20
+        steps:
+            - uses: actions/checkout@v4
+              with:
+                  fetch-depth: 0
+
+            - name: Wait for GitHub Pages to publish this commit
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  for i in $(seq 1 60); do
+                      read -r status commit < <(gh api "repos/${{ github.repository }}/pages/builds/latest" --jq '.status + " " + .commit')
+                      echo "pages build: $status $commit"
+                      if [ "$status" = "built" ] && git merge-base --is-ancestor "${{ github.sha }}" "$commit" 2>/dev/null; then
+                          exit 0
+                      fi
+                      if [ "$status" = "errored" ]; then echo "pages build errored"; exit 1; fi
+                      sleep 15
+                  done
+                  echo "timed out waiting for Pages"; exit 1
+
+            - name: Submit changed pages
+              run: python3 scripts/indexnow.py "${{ github.event.before }}" "${{ github.sha }}"
