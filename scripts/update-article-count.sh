@@ -23,7 +23,7 @@ if [ "$count" -ne "$files" ]; then
 fi
 
 # The two index.html patterns were removed 2026-11-19 when the Notebook band was parked
-# (scratch/home_parked_sections_20261119.html). Add them back if a count returns to the home page:
+# (scratch/home_parked_sections_20261119.html, deleted 2026-12-05; git show 92a610c:scratch/home_parked_sections_20261119.html). Add them back if a count returns to the home page:
 #   "index.html|(<h2>)([0-9]+)( articles on how operating improvement actually happens\.</h2>)"
 #   "index.html|(<a class=\"link-more\" href=\"articles\.html\">All )([0-9]+)( &rarr;</a>)"
 patterns=(
