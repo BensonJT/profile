@@ -44,6 +44,8 @@ AUTHOR_RE = re.compile(
 )
 BYLINE_RE = re.compile(r"(<p class=\"article-byline\">)(.*?)(</p>)", re.S)
 CTA_RE = re.compile(r"<!-- CTA:START -->.*?<!-- CTA:END -->", re.S)
+FACT_RE = re.compile(r"(<span data-fact=\"([\w-]+)\">)(.*?)(</span>)", re.S)
+FACT_EXEMPT = ("tools/",)  # LinkedIn image makers: LinkedIn keeps its own wording (Jeff, 2026-12-05)
 MONTHS = "January February March April May June July August September October November December".split()
 
 # Tags this script owns inside <head>; any copy outside the block is removed.
@@ -369,7 +371,7 @@ def content_sha(text):
     """Fingerprint of the page's own content: leaves out everything stamped (head block, byline, author
     card, site-wide CTA and footer), so dates move only when the page itself changes."""
     head, _, rest = text.partition("</head>")
-    rest = CTA_RE.sub("", AUTHOR_RE.sub("", BYLINE_RE.sub("", rest)))
+    rest = FACT_RE.sub("", CTA_RE.sub("", AUTHOR_RE.sub("", BYLINE_RE.sub("", rest))))
     return hashlib.sha1((strip_managed(head) + rest).encode("utf-8")).hexdigest()[:12]
 
 
@@ -396,6 +398,30 @@ def stamp_body(path, rest, page):
     return AUTHOR_RE.sub(card, rest, count=1)
 
 
+def stamp_facts(text, facts, where):
+    """Fill every <span data-fact="key"> from identity.facts, so a shared number reads the same on every page."""
+    def fill(m):
+        if m.group(2) not in facts:
+            raise SystemExit("build-seo: %s uses data-fact=\"%s\", which data/site.json identity.facts lacks"
+                             % (where, m.group(2)))
+        return m.group(1) + html.escape(facts[m.group(2)], quote=False) + m.group(4)
+    return FACT_RE.sub(fill, text)
+
+
+def retired(files, phrases):
+    """Gate: wording the site no longer uses (identity.retired_phrases), in any page or the registry."""
+    out = []
+    rx = re.compile("|".join(re.escape(x) for x in phrases), re.I) if phrases else None
+    for p in files if rx else []:
+        if p.startswith(FACT_EXEMPT) or not p.endswith(".html"):
+            continue
+        for n, line in enumerate((ROOT / p).read_text(encoding="utf-8").splitlines(), 1):
+            for m in rx.finditer(line):
+                out.append("%s:%d: \"%s\" is retired wording (data/site.json identity.retired_phrases)"
+                           % (p, n, m.group(0)))
+    return out
+
+
 def h1_text(text):
     m = re.search(r"<h1\b[^>]*>(.*?)</h1>", text, re.S | re.I)
     return clean(re.sub(r"<[^>]+>", "", m.group(1))) if m else ""
@@ -417,7 +443,8 @@ def stamp(path, text, page, pages, ident):
     else:
         m = re.search(r"<head\b[^>]*>\n?", head, re.I)
         cut, ind = m.end(), "    "
-    return head[:cut] + block(path, page, pages, ident, ind) + head[cut:] + "</head>" + stamp_body(path, rest, page)
+    rest = stamp_facts(stamp_body(path, rest, page), ident.get("facts", {}), path)
+    return head[:cut] + block(path, page, pages, ident, ind) + head[cut:] + "</head>" + rest
 
 
 # ---------------------------------------------------------------- checks
@@ -508,6 +535,14 @@ def main():
             if not check:
                 (ROOT / p).write_text(new, encoding="utf-8")
 
+    for part in sorted((ROOT / "partials").glob("*.html")):
+        old = part.read_text(encoding="utf-8")
+        new = stamp_facts(old, ident.get("facts", {}), "partials/" + part.name)
+        if new != old:
+            changed.append("partials/" + part.name)
+            if not check:
+                part.write_text(new, encoding="utf-8")
+
     smap = sitemap(pages, ident)
     smap_changed = not SITEMAP.exists() or SITEMAP.read_text(encoding="utf-8") != smap
     if smap_changed and not check:
@@ -520,7 +555,12 @@ def main():
     if data_changed and not check:
         DATA.write_text(data_text, encoding="utf-8")
 
-    errors = gate(files)
+    errors = gate(files) + retired(files, ident.get("retired_phrases", []))
+    rx = re.compile("|".join(re.escape(x) for x in ident.get("retired_phrases", [])) or "(?!)", re.I)
+    person = json.dumps(ident.get("person", {}), ensure_ascii=False)
+    for where, text in [("identity.person", person)] + [(k, json.dumps(v, ensure_ascii=False)) for k, v in pages.items()]:
+        for m in rx.finditer(text):
+            errors.append("data/site.json %s: \"%s\" is retired wording" % (where, m.group(0)))
     for w in warnings(pages, texts) if not quiet else []:
         print("build-seo: warning: " + w)
     for p in added:

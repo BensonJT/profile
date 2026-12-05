@@ -3,6 +3,16 @@
         "base": "https://bensonjt.github.io/profile/",
         "site_name": "Jeffrey Benson",
         "default_image": "img/og-card.png?v=20261121",
+        "facts": {
+            "tenure": "15+ years"
+        },
+        "retired_phrases": [
+            "30+ years",
+            "three decades",
+            "31 years",
+            "thirty years",
+            "thirty-one years"
+        ],
         "verification": {
             "google": "",
             "bing": ""
@@ -305,8 +315,8 @@
             "crumb": "Building the Team: Senior, Lean, and AI-Native by Design",
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
-            "modified": "2026-11-25",
-            "content_sha": "bf8a62eacefb"
+            "modified": "2026-12-05",
+            "content_sha": "0f8d978eaf1f"
         },
         "article-gpo-earn-keep-ebitda.html": {
             "type": "article",
@@ -469,18 +479,18 @@
             "description": "How I find the weight broken processes put on the people who do the work, then fix the processes and build the data systems that lift it.",
             "crumb": "The Operator Method",
             "published": "2026-05-16",
-            "modified": "2026-11-25",
-            "content_sha": "2779fcb2f454"
+            "modified": "2026-12-05",
+            "content_sha": "9904b6915810"
         },
         "article-servant-leadership.html": {
             "type": "article",
             "index": true,
             "title": "Six Practices of Servant Leadership - Jeffrey Benson",
-            "description": "Six operating principles that held up over three decades of high-pressure transformation work, each with the story it came from.",
+            "description": "Six operating principles that held up through 15+ years of high-pressure transformation work, each with the story it came from.",
             "crumb": "Six Practices of Servant Leadership",
             "published": "2026-05-16",
-            "modified": "2026-11-25",
-            "content_sha": "35669ef551e4",
+            "modified": "2026-12-05",
+            "content_sha": "b2e3c7d00f8d",
             "published_label": "May 2026"
         },
         "articles.html": {
@@ -492,16 +502,16 @@
             "og_description": "33 articles on process improvement, change management, measurement and building AI systems.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/articles.png",
             "crumb": "The Operator’s Notebook: Frameworks & Reflections",
-            "modified": "2026-11-25",
-            "content_sha": "7ae9b0436c42"
+            "modified": "2026-12-05",
+            "content_sha": "dca9996cb5ed"
         },
         "cornerstone/index.html": {
             "type": "consulting",
             "index": true,
             "title": "Cornerstone Solutions | Operational Excellence Consulting",
             "description": "Cornerstone Solutions: operational excellence and transformation for leaders who want the change to last.",
-            "modified": "2026-11-30",
-            "content_sha": "507d5cab3abf"
+            "modified": "2026-12-05",
+            "content_sha": "6a442320fe4b"
         },
         "cornerstone/privacy.html": {
             "type": "legal",
@@ -648,7 +658,7 @@
             "og_description": "Operational Excellence & Business Transformation · Lean Six Sigma Black Belt · Applied AI. $61M realized savings, 15 to 500 servers a week, procedural errors down 86%, attrition 50% to 1%, $18–22M of hidden capacity.",
             "image": "https://bensonjt.github.io/profile/img/og-card.png?v=20261121",
             "modified": "2026-12-05",
-            "content_sha": "6240c9fdaad5"
+            "content_sha": "c93f93200f71"
         },
         "method.html": {
             "type": "section",
@@ -658,8 +668,8 @@
             "og_description": "Break the problem down, measure it, redesign it, and hand it off. Plus six leadership principles, each backed by a colleague.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/method.png?v=20261120",
             "crumb": "Approach",
-            "modified": "2026-11-25",
-            "content_sha": "9db75ac706fa"
+            "modified": "2026-12-05",
+            "content_sha": "55d93e6279eb"
         },
         "my-presentation.html": {
             "type": "deep_dive",
@@ -691,7 +701,7 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/systems.png?v=20261120",
             "crumb": "Systems",
             "modified": "2026-12-05",
-            "content_sha": "30bb79ffe88b"
+            "content_sha": "fc358e7f53a4"
         },
         "terms.html": {
             "type": "legal",
@@ -721,7 +731,7 @@
             "index": true,
             "title": "Operational Excellence Results | Jeffrey Benson",
             "description": "Nine Verizon projects, 1997–2025, each with the situation, obstacle, action and measured result, from $61M realized savings to attrition cut from 50% to 1%.",
-            "og_description": "Nine projects across 30+ years: situation, obstacle, action and measured result for each.",
+            "og_description": "Nine Verizon projects: situation, obstacle, action and measured result for each.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/work.png?v=20261120",
             "crumb": "Results",
             "modified": "2026-12-05",

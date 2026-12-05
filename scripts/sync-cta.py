@@ -21,6 +21,9 @@ OLD_CLOSE = re.compile(r'\n[ \t]*(?:<!-- [^\n]*CLOSE[^\n]*-->\s*)?<section class
 def block(indent):
     body = (ROOT / "partials/cta.html").read_text(encoding="utf-8").rstrip("\n").split("\n")
     body = [l for l in body if not l.startswith("<!--") and not l.startswith("     between")]
+    # The stamped block comes from the partial, so prettier must not reflow it (it would differ from the partial
+    # on the next stamp). <!-- prettier-ignore --> covers the next top-level element: the band and the footer.
+    body = [x for l in body for x in ((["<!-- prettier-ignore -->"] if l.startswith(("<section", "<footer")) else []) + [l])]
     return "\n".join([indent + START] + [(indent + l) if l else l for l in body] + [indent + END])
 
 
