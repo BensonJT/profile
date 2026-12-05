@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Keeps the article count in index.html and articles.html honest, and syncs the site-wide CTA. Enabled via:
+# Keeps the article count honest, syncs the site-wide CTA, and stamps search/AI metadata + sitemap. Enabled via:
 #   git config core.hooksPath githooks
 set -euo pipefail
 
@@ -14,12 +14,13 @@ for f in $(git -C "$repo_root" diff --name-only -- '*.html'); do
     fi
 done
 
-# Sitemap: rebuilt from the HTML files on every commit (noindex and canonical-elsewhere pages left out).
-python3 "$repo_root/scripts/build-sitemap.py"
-if [ -n "$(git -C "$repo_root" status --porcelain -- sitemap.xml)" ]; then
-    git -C "$repo_root" add sitemap.xml
-    echo "pre-commit: sitemap.xml updated and staged"
-fi
+# Search and AI metadata: stamp every page's <head> from data/site.json and rebuild sitemap.xml
+# (scripts/build-seo.py). Fails the commit if an email address or phone number appears anywhere.
+python3 "$repo_root/scripts/build-seo.py" -q
+for f in $(git -C "$repo_root" diff --name-only -- '*.html' data/site.json sitemap.xml); do
+    git -C "$repo_root" add "$f"
+done
+git -C "$repo_root" add data/site.json sitemap.xml
 
 for f in index.html articles.html; do
     if ! git diff --quiet -- "$repo_root/$f"; then

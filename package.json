@@ -3,7 +3,7 @@
     "private": true,
     "description": "bensonjt.github.io/profile: static site. Node is only for the lint, test and build tools below. The lint step covers the builder CSS and control-charts page; the older pages predate it (site.css and several pages already fail the stylelint and Prettier style rules).",
     "scripts": {
-        "test": "bash scripts/update-article-count.sh --check && npm run lint && python3 tools/tests/check_links.py && npm run test:fitmap",
+        "test": "bash scripts/update-article-count.sh --check && python3 scripts/build-seo.py --check -q && npm run lint && python3 tools/tests/check_links.py && npm run test:fitmap",
         "test:count": "bash scripts/update-article-count.sh --check",
         "test:links": "python3 tools/tests/check_links.py",
         "test:figures": "python3 tools/tests/recount_ai_dependence.py",
