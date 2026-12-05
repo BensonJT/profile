@@ -24,8 +24,9 @@ from xml.sax.saxutils import escape
 
 BASE = "https://bensonjt.github.io/profile/"
 EXCLUDE_DIRS = ("node_modules/", "partials/", "scratch/", "proto/", "slides/", "tools/", "githooks/", ".claude/")
-ROOT = subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True,
-                      cwd=os.path.dirname(os.path.abspath(__file__))).stdout.strip()
+# The repo root from this file's location: inside a git hook, GIT_DIR/GIT_INDEX_FILE are set, and
+# `git rev-parse --show-toplevel` run from scripts/ can come back empty.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 NOINDEX_RE = re.compile(r"<meta\s[^>]*name=[\"']robots[\"'][^>]*content=[\"'][^\"']*noindex", re.I | re.S)
 NOINDEX_RE2 = re.compile(r"<meta\s[^>]*content=[\"'][^\"']*noindex[^\"']*[\"'][^>]*name=[\"']robots[\"']", re.I | re.S)
