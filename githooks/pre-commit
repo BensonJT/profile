@@ -14,6 +14,13 @@ for f in $(git -C "$repo_root" diff --name-only -- '*.html'); do
     fi
 done
 
+# Sitemap: rebuilt from the HTML files on every commit (noindex and canonical-elsewhere pages left out).
+python3 "$repo_root/scripts/build-sitemap.py"
+if [ -n "$(git -C "$repo_root" status --porcelain -- sitemap.xml)" ]; then
+    git -C "$repo_root" add sitemap.xml
+    echo "pre-commit: sitemap.xml updated and staged"
+fi
+
 for f in index.html articles.html; do
     if ! git diff --quiet -- "$repo_root/$f"; then
         git add "$repo_root/$f"
