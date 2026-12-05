@@ -382,8 +382,47 @@ def long_date(iso):
     return "%s %d, %s" % (MONTHS[int(m) - 1], int(d), y)
 
 
+def add_main(rest):
+    """Wrap the page's content in <main> (from the end of the site nav to the CTA/footer) if it has none."""
+    if re.search(r"<main\b", rest, re.I):
+        return rest
+    nav = re.search(r"</nav>[ \t]*\n", rest)
+    end = re.search(r"\n([ \t]*)(?:<!-- CTA:START -->|<footer\b)", rest)
+    if not nav or not end or end.start() < nav.end():
+        return rest
+    ind = end.group(1)
+    return (rest[:nav.end()] + ind + "<main>\n" + rest[nav.end():end.start()] + "\n" + ind + "</main>"
+            + rest[end.start():])
+
+
+def deck_h1(text):
+    """Slide decks: promote slide 1's headline to the page's one <h1>, with every h2 style rule copied to h1."""
+    if 'class="slide' not in text or re.search(r"<h1\b", text, re.I):
+        return text
+    m = re.search(r'(<section class="slide[^"]*" id="s1"[^>]*>.*?)<h2\b([^>]*)>(.*?)</h2>', text, re.S)
+    if not m:
+        return text
+    text = text[:m.start()] + m.group(1) + "<h1%s>%s</h1>" % (m.group(2), m.group(3)) + text[m.end():]
+
+    def twin(css):
+        out = []
+        for rule in css.split("}"):
+            if "{" not in rule:
+                out.append(rule)
+                continue
+            sel, body = rule.split("{", 1)
+            parts = [x for x in sel.split(",")]
+            extra = [re.sub(r"(^|[\s>+~])h2(?![\w-])", r"\1h1", x) for x in parts
+                     if re.search(r"(^|[\s>+~])h2(?![\w-])", x)]
+            out.append(",".join(parts + [x for x in extra if x not in parts]) + "{" + body)
+        return "}".join(out)
+    return re.sub(r"(<style>)(.*?)(</style>)", lambda k: k.group(1) + twin(k.group(2)) + k.group(3), text, flags=re.S)
+
+
 def stamp_body(path, rest, page):
-    """Articles: dated byline and the static author card (retires author-card.js)."""
+    """Indexed pages: a <main> landmark. Articles: dated byline and the static author card (retires author-card.js)."""
+    if page.get("index"):
+        rest = add_main(rest)
     if page.get("type") != "article":
         return rest
     label = page.get("published_label") or long_date(page["published"])
@@ -432,6 +471,8 @@ def h1_text(text):
 def stamp(path, text, page, pages, ident):
     if "</head>" not in text:
         return text
+    if page.get("index"):
+        text = deck_h1(text)
     head, rest = text.split("</head>", 1)
     head = strip_managed(head)
     anchor = None
@@ -519,7 +560,8 @@ def main():
     for p, page in pages.items():
         if page.get("type") == "redirect":
             continue
-        sha = content_sha(texts[p])
+        page.setdefault("modified", last_commit(p))
+        sha = content_sha(stamp(p, texts[p], page, pages, ident))
         if page.get("content_sha") != sha:
             # first sight: the last commit's date; afterwards: the day the page's own content changed
             page["modified"] = today() if page.get("content_sha") else last_commit(p)

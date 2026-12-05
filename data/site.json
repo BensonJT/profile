@@ -124,7 +124,7 @@
             "description": "How banks measure and report the value of AI: an analysis of every US bank 10-K since 2015 and the 2025-2026 research on AI value, checked figure by figure.",
             "crumb": "AI Value in Banking",
             "modified": "2026-10-27",
-            "content_sha": "7965edd0f415"
+            "content_sha": "f365495b067c"
         },
         "article-adkar-ability.html": {
             "type": "article",
@@ -135,7 +135,7 @@
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "3cd626209d76"
+            "content_sha": "1aa9ac986f17"
         },
         "article-adkar-awareness.html": {
             "type": "article",
@@ -146,7 +146,7 @@
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "4c871275ded7"
+            "content_sha": "66eec900c573"
         },
         "article-adkar-desire.html": {
             "type": "article",
@@ -157,7 +157,7 @@
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "792afe517e82"
+            "content_sha": "09b7c5b9b11f"
         },
         "article-adkar-flagship.html": {
             "type": "article",
@@ -168,7 +168,7 @@
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "53901e683d46"
+            "content_sha": "1b5f6e01dab1"
         },
         "article-adkar-knowledge.html": {
             "type": "article",
@@ -179,7 +179,7 @@
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "fe6696d24660"
+            "content_sha": "822cae31a781"
         },
         "article-adkar-reinforcement.html": {
             "type": "article",
@@ -190,7 +190,7 @@
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "06c51476fe88"
+            "content_sha": "2d5be06927d9"
         },
         "article-agentic-agents.html": {
             "type": "article",
@@ -201,7 +201,7 @@
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-11-25",
-            "content_sha": "884b60024e15"
+            "content_sha": "f8a04b6289ef"
         },
         "article-agentic-context.html": {
             "type": "article",
@@ -212,7 +212,7 @@
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-11-25",
-            "content_sha": "641111f7f0e7"
+            "content_sha": "832798410db9"
         },
         "article-agentic-workflows.html": {
             "type": "article",
@@ -223,7 +223,7 @@
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-11-25",
-            "content_sha": "5dddde5a2a80"
+            "content_sha": "e02ddaa39b35"
         },
         "article-automate-mess.html": {
             "type": "article",
@@ -233,7 +233,7 @@
             "crumb": "You Can't Automate a Mess",
             "published": "2025-01-01",
             "modified": "2026-11-25",
-            "content_sha": "a9739641eb1d",
+            "content_sha": "644572f3f277",
             "published_label": "2023-2025"
         },
         "article-forest-and-trees-2.html": {
@@ -245,7 +245,7 @@
             "published": "2019-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "d5140f5a5774",
+            "content_sha": "ddd56f83628f",
             "published_label": "2019"
         },
         "article-forest-and-trees-3.html": {
@@ -257,7 +257,7 @@
             "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "3199b91364d8",
+            "content_sha": "c59a2b479374",
             "published_label": "2025"
         },
         "article-forest-and-trees-4.html": {
@@ -269,7 +269,7 @@
             "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "814ad6cd09c9",
+            "content_sha": "ba01e233dd9e",
             "published_label": "2025"
         },
         "article-forest-and-trees-5.html": {
@@ -281,7 +281,7 @@
             "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "727226b3047f",
+            "content_sha": "14dd0afacd30",
             "published_label": "2025"
         },
         "article-forest-and-trees-6.html": {
@@ -293,7 +293,7 @@
             "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "330c96fe5237",
+            "content_sha": "209d6c62d778",
             "published_label": "2025"
         },
         "article-forest-and-trees.html": {
@@ -305,7 +305,7 @@
             "published": "2018-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "438188ed3c99",
+            "content_sha": "bc1ee5fe3f34",
             "published_label": "2018"
         },
         "article-gpo-building-team.html": {
@@ -317,7 +317,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-12-05",
-            "content_sha": "0f8d978eaf1f"
+            "content_sha": "5e3e20be5198"
         },
         "article-gpo-earn-keep-ebitda.html": {
             "type": "article",
@@ -328,7 +328,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "428e2ecaddf1"
+            "content_sha": "11365da12e85"
         },
         "article-gpo-flagship.html": {
             "type": "article",
@@ -339,7 +339,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "646dbee8d452"
+            "content_sha": "fc749bdeb6fb"
         },
         "article-gpo-seams-leak-value.html": {
             "type": "article",
@@ -350,7 +350,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "bd3bf5d66922"
+            "content_sha": "a391267919f1"
         },
         "article-gpo-service-before-standards.html": {
             "type": "article",
@@ -361,7 +361,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "f73d037ec87f"
+            "content_sha": "8772e062b39b"
         },
         "article-gpo-validate-mandate.html": {
             "type": "article",
@@ -372,7 +372,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "3f15b6a533d1"
+            "content_sha": "f3ea572fd058"
         },
         "article-gpo-what-gpo-owns.html": {
             "type": "article",
@@ -383,7 +383,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "70e038f92613"
+            "content_sha": "d270b6ba8c10"
         },
         "article-mathematics-of-morale.html": {
             "type": "article",
@@ -393,7 +393,7 @@
             "crumb": "The Mathematics of Morale",
             "published": "2025-01-01",
             "modified": "2026-11-25",
-            "content_sha": "059c981309ce",
+            "content_sha": "118fc340bb34",
             "published_label": "2023-2025"
         },
         "article-msa-appraiser-is-a-model.html": {
@@ -405,7 +405,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "7efa56b84f34"
+            "content_sha": "1d06b69a7f30"
         },
         "article-msa-gage-is-a-person.html": {
             "type": "article",
@@ -416,7 +416,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "0608fca4a624"
+            "content_sha": "01a81e2b9327"
         },
         "article-msa-keeping-it-under-control.html": {
             "type": "article",
@@ -427,7 +427,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "60729c49b4e3"
+            "content_sha": "7ae7bed568fc"
         },
         "article-msa-partly-automated-appraiser.html": {
             "type": "article",
@@ -438,7 +438,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "a29a5b320881"
+            "content_sha": "61995534dfa9"
         },
         "article-msa-running-it-as-a-control.html": {
             "type": "article",
@@ -449,7 +449,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "6399d3b15ca3"
+            "content_sha": "b5d14d0f5fc9"
         },
         "article-msa-running-the-study.html": {
             "type": "article",
@@ -460,7 +460,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "3b1fda51988c"
+            "content_sha": "c80e021be525"
         },
         "article-msa-the-mapping.html": {
             "type": "article",
@@ -471,7 +471,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "0787caf7348c"
+            "content_sha": "fe5315f69e0d"
         },
         "article-operator-method.html": {
             "type": "article",
@@ -481,7 +481,7 @@
             "crumb": "The Operator Method",
             "published": "2026-05-16",
             "modified": "2026-12-05",
-            "content_sha": "9904b6915810"
+            "content_sha": "c898771fc8be"
         },
         "article-servant-leadership.html": {
             "type": "article",
@@ -491,7 +491,7 @@
             "crumb": "Six Practices of Servant Leadership",
             "published": "2026-05-16",
             "modified": "2026-12-05",
-            "content_sha": "b2e3c7d00f8d",
+            "content_sha": "ada1f7a78f49",
             "published_label": "May 2026"
         },
         "articles.html": {
@@ -529,7 +529,7 @@
             "description": "Six Sigma quality analysis of a healthcare claims migration (CMS synthetic data): the averages pass, the detail does not. Recommendation: do not proceed as is.",
             "crumb": "Data Migration Quality Analysis",
             "modified": "2026-11-19",
-            "content_sha": "55c4ee63e8c0"
+            "content_sha": "047f13f43c47"
         },
         "first/build.html": {
             "type": "guide",
@@ -538,7 +538,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "Under the hood",
             "modified": "2026-09-23",
-            "content_sha": "6c19d3803f5d"
+            "content_sha": "807c2e2a02f8"
         },
         "first/first.html": {
             "type": "guide",
@@ -547,7 +547,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "Overview",
             "modified": "2026-09-23",
-            "content_sha": "8248fc957ff8"
+            "content_sha": "6566930ab2a3"
         },
         "first/frame.html": {
             "type": "guide",
@@ -556,7 +556,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "F · Frame",
             "modified": "2026-09-23",
-            "content_sha": "db3cb203f6c7"
+            "content_sha": "d2bccbacdce6"
         },
         "first/isolate.html": {
             "type": "guide",
@@ -565,7 +565,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "I · Isolate",
             "modified": "2026-09-23",
-            "content_sha": "f9f1b864fc9c"
+            "content_sha": "5ee855f71f64"
         },
         "first/reference.html": {
             "type": "guide",
@@ -574,7 +574,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "Reference",
             "modified": "2026-09-23",
-            "content_sha": "e739ceac3c2a"
+            "content_sha": "1932f37026e8"
         },
         "first/root.html": {
             "type": "guide",
@@ -583,7 +583,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "R · Root",
             "modified": "2026-09-23",
-            "content_sha": "f18847b4896d"
+            "content_sha": "9c0fb021ef53"
         },
         "first/select.html": {
             "type": "guide",
@@ -592,7 +592,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "S · Select",
             "modified": "2026-09-23",
-            "content_sha": "6b773d325ad0"
+            "content_sha": "8fa2b25f42eb"
         },
         "first/track.html": {
             "type": "guide",
@@ -601,7 +601,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "T · Track",
             "modified": "2026-09-23",
-            "content_sha": "fd7022b67fb5"
+            "content_sha": "10408f2bbd4b"
         },
         "first/views.html": {
             "type": "guide",
@@ -610,7 +610,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "Views",
             "modified": "2026-09-23",
-            "content_sha": "06c9da13bf5e"
+            "content_sha": "0ed9883495fc"
         },
         "first/workflow.html": {
             "type": "guide",
@@ -619,7 +619,7 @@
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "Workflow",
             "modified": "2026-09-23",
-            "content_sha": "0a1e4ef6f798"
+            "content_sha": "50203e88bcbc"
         },
         "fit-analyzer-map.html": {
             "type": "deep_dive",
@@ -630,7 +630,7 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/fit-analyzer-map.png",
             "crumb": "Requirements Fit Analyzer: how it works",
             "modified": "2026-11-25",
-            "content_sha": "518ce6b3ba71"
+            "content_sha": "12129d8e535e"
         },
         "forester-presentation.html": {
             "type": "deep_dive",
@@ -639,7 +639,7 @@
             "description": "Forester, a process-modeling application: the idea, what is shipped today, and what is planned. November 2026.",
             "crumb": "Forester",
             "modified": "2026-11-19",
-            "content_sha": "4680fcd2ced1"
+            "content_sha": "ddc37518040d"
         },
         "grading-presentation.html": {
             "type": "deep_dive",
@@ -648,7 +648,7 @@
             "description": "An AI grading exercise from my job-search pipeline: how it runs, what it found, and how its grades were checked against a blind audit and my own.",
             "crumb": "Grading the Grader",
             "modified": "2026-11-03",
-            "content_sha": "25eaaa77a735"
+            "content_sha": "fa4014062cf3"
         },
         "index.html": {
             "type": "home",
@@ -659,7 +659,7 @@
             "og_description": "Operational Excellence & Business Transformation · Lean Six Sigma Black Belt · Applied AI. $61M realized savings, 15 to 500 servers a week, procedural errors down 86%, attrition 50% to 1%, $18–22M of hidden capacity.",
             "image": "https://bensonjt.github.io/profile/img/og-card.png?v=20261121",
             "modified": "2026-12-05",
-            "content_sha": "c93f93200f71"
+            "content_sha": "b393e4de56d0"
         },
         "method.html": {
             "type": "section",
@@ -670,7 +670,7 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/method.png?v=20261120",
             "crumb": "Approach",
             "modified": "2026-12-05",
-            "content_sha": "55d93e6279eb"
+            "content_sha": "1ffa4b61b36d"
         },
         "my-presentation.html": {
             "type": "deep_dive",
@@ -679,7 +679,7 @@
             "description": "Where my experience fits the job market: six slides from my job-search pipeline, snapshot of December 3, 2026.",
             "crumb": "Volume vs Fit",
             "modified": "2026-12-03",
-            "content_sha": "b2ad7175ac12"
+            "content_sha": "3814baadea77"
         },
         "privacy.html": {
             "type": "legal",
