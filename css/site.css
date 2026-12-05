@@ -883,6 +883,11 @@ h3 {
     color: rgba(240, 234, 214, 0.45);
     padding-bottom: var(--s-8);
 }
+.foot__fine a {
+    font-size: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
 
 /* ---------- 16. PAGE HEADER (interior pages) ---------- */
 .page-head {

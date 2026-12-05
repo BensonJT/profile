@@ -718,7 +718,7 @@ body {
 }
 
 /* ── Author card ──────────────────────────────────────────────────────────
-   Injected by author-card.js into <div id="author-card"></div>. Styling
+   Stamped from partials/author-card.html by scripts/build-seo.py. Styling
    lives here rather than inline so the card can be restyled in one place.
 
    Selectors carry a redundant .author-card ancestor on purpose. Each article

@@ -92,7 +92,7 @@
             "description": "Control charts that show whether the AI judge in my job-search pipeline, and the nightly runs around it, stay steady from one test and one night to the next.",
             "crumb": "AI Builder: Control Charts",
             "modified": "2026-12-05",
-            "content_sha": "558a8449ffea"
+            "content_sha": "7fcf3dcb9497"
         },
         "ai-builder-evaluation.html": {
             "type": "redirect"
@@ -118,210 +118,217 @@
         "article-adkar-ability.html": {
             "type": "article",
             "index": true,
-            "title": "Ability: The Gap Between Knowing How and Doing It | Jeffrey Benson",
-            "description": "Training is complete and go-live is green, and two months later 40% of the team is still running the old process. Eight blueprints for closing the gap between knowing how and doing it, with coaching, practice and feedback.",
+            "title": "ADKAR Ability: Closing the Gap Between Knowing and Doing",
+            "description": "Training is done and go-live is green, yet 40% still run the old process. Eight blueprints for closing the gap with coaching, practice and feedback.",
             "crumb": "Ability: The Gap Between Knowing How and Doing It",
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "7e08dd190e7f"
+            "content_sha": "3cd626209d76"
         },
         "article-adkar-awareness.html": {
             "type": "article",
             "index": true,
-            "title": "Awareness: How to Build a Change Campaign | Jeffrey Benson",
-            "description": "Awareness is a state of understanding people reach through repeated, relevant communication from senders they trust. A dispatch redesign story and eight program design blueprints for building it at scale.",
+            "title": "ADKAR Awareness: How to Build a Change Campaign",
+            "description": "Awareness comes from repeated, relevant messages from trusted senders. A dispatch redesign story and eight blueprints for building it at scale.",
             "crumb": "Awareness: How to Build a Change Campaign",
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "183610ac2f36"
+            "content_sha": "4c871275ded7"
         },
         "article-adkar-desire.html": {
             "type": "article",
             "index": true,
-            "title": "Desire: Resistance Is a Design Problem | Jeffrey Benson",
-            "description": "Resistance tells you where a change program's design has not addressed what people care about. Eight blueprints for building Desire, the ADKAR element Prosci calls typically the most challenging.",
+            "title": "ADKAR Desire: Resistance Is a Design Problem",
+            "description": "Resistance shows where a change program ignores what people care about. Eight blueprints for building Desire, often the hardest ADKAR element.",
             "crumb": "Desire: Resistance Is a Design Problem",
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "0753d8f8415b"
+            "content_sha": "792afe517e82"
         },
         "article-adkar-flagship.html": {
             "type": "article",
             "index": true,
-            "title": "The Prescription Trap | Jeffrey Benson",
-            "description": "In Prosci's research, 41% of respondents said over half of the employee resistance they experienced was avoidable. ADKAR is the diagnostic framework that finds where people are stuck before a program prescribes the fix.",
+            "title": "The Prescription Trap: ADKAR as a Change Diagnostic",
+            "description": "Prosci respondents said much of the resistance they saw was avoidable. ADKAR finds where people are stuck before a program prescribes the fix.",
             "crumb": "The Prescription Trap",
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "03cfa5327a57"
+            "content_sha": "53901e683d46"
         },
         "article-adkar-knowledge.html": {
             "type": "article",
             "index": true,
-            "title": "Knowledge: Why Many Training Programs Are Delivered in the Wrong Order | Jeffrey Benson",
-            "description": "The training calendar is set and completion rates are tracked, and adoption still struggles. Prosci finds many organizations offer training too soon. Eight blueprints for sequencing Knowledge after Awareness and Desire.",
+            "title": "ADKAR Knowledge: Why Training Comes in the Wrong Order",
+            "description": "Training dates are set and completions tracked, yet adoption struggles. Why Knowledge belongs after Awareness and Desire, with eight blueprints.",
             "crumb": "Knowledge: Why Many Training Programs Are Delivered in the Wrong Order",
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "10dfe84da452"
+            "content_sha": "fe6696d24660"
         },
         "article-adkar-reinforcement.html": {
             "type": "article",
             "index": true,
-            "title": "Reinforcement: The Phase That Determines Whether Change Sticks | Jeffrey Benson",
-            "description": "The project closes, the resources roll off, and fourteen months later two-thirds of the team is running a hybrid of old and new. Eight blueprints for making the new way of working the default.",
+            "title": "ADKAR Reinforcement: Making Change Stick | Jeffrey Benson",
+            "description": "Fourteen months after go-live, two-thirds of the team runs a hybrid of old and new. Eight blueprints for making the new way the default.",
             "crumb": "Reinforcement: The Phase That Determines Whether Change Sticks",
             "published": "2026-05-19",
             "series": "ADKAR Practitioner Series",
             "modified": "2026-11-25",
-            "content_sha": "2b264f9a95f3"
+            "content_sha": "06c51476fe88"
         },
         "article-agentic-agents.html": {
             "type": "article",
             "index": true,
-            "title": "Agents: The Agent Calls the Code | Jeffrey Benson",
-            "description": "Part 2 of Deterministic First: Agentic Systems. An agent owns the path and calls deterministic scripts for every step with one right answer, with a script in the evaluator's seat and people reviewing where it flags.",
+            "title": "AI Agents: The Agent Calls the Code | Jeffrey Benson",
+            "description": "Part 2 of Deterministic First: an agent owns the path but calls deterministic scripts for every step with one right answer, and people review flags.",
             "crumb": "Agents: The Agent Calls the Code",
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-11-25",
-            "content_sha": "d24ac4ac8899"
+            "content_sha": "884b60024e15"
         },
         "article-agentic-context.html": {
             "type": "article",
             "index": true,
-            "title": "Context: Load Only What the Step Needs | Jeffrey Benson",
-            "description": "Part 3 of Deterministic First: Agentic Systems. How routers, skills and notes let an agent load only the 1% to 5% of its instructions that the current step needs, with the counts as of November 12, 2026.",
+            "title": "AI Agent Context: Load Only What the Step Needs",
+            "description": "Part 3 of Deterministic First: how routers, skills and notes let an agent load only the 1% to 5% of its instructions the current step needs.",
             "crumb": "Context: Load Only What the Step Needs",
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-11-25",
-            "content_sha": "59c625ae3417"
+            "content_sha": "641111f7f0e7"
         },
         "article-agentic-workflows.html": {
             "type": "article",
             "index": true,
-            "title": "Workflows: Code Owns the Path | Jeffrey Benson",
-            "description": "Part 1 of Deterministic First: Agentic Systems. In a workflow, code owns the path: rules, classical models, a cheap AI judge and a frontier model each get only the decisions they passed a test for, ordered by price.",
+            "title": "AI Workflows: Code Owns the Path | Jeffrey Benson",
+            "description": "Part 1 of Deterministic First: in a workflow, code owns the path, and rules, models and AI judges get only the decisions they passed a test for.",
             "crumb": "Workflows: Code Owns the Path",
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-11-25",
-            "content_sha": "1ef1cf87e4ac"
+            "content_sha": "5dddde5a2a80"
         },
         "article-automate-mess.html": {
             "type": "article",
             "index": true,
-            "title": "You Can't Automate a Mess - Jeffrey Benson",
-            "description": "How redesigning the zip code map under an automated dispatch tool doubled its success rate and set up a capacity model that surfaced $18M to $22M in capacity variance.",
+            "title": "You Can't Automate a Mess: Fix the Process First",
+            "description": "Redesigning the zip code map under an automated dispatch tool doubled its success rate and set up a capacity model that found $18M to $22M.",
             "crumb": "You Can't Automate a Mess",
-            "published": "2026-05-16",
+            "published": "2025-01-01",
             "modified": "2026-11-25",
-            "content_sha": "bef0b8da5fa5"
+            "content_sha": "a9739641eb1d",
+            "published_label": "2023-2025"
         },
         "article-forest-and-trees-2.html": {
             "type": "article",
             "index": true,
-            "title": "How to See the Forest and the Trees (Part II): Activity Node Analysis - Jeffrey Benson",
-            "description": "Activity Node Analysis and functional decomposition. Learn how to decompose any process from its highest view (L0) into the activities that make it up, and how deep to go.",
+            "title": "Process Decomposition II: Activity Node Analysis",
+            "description": "Activity Node Analysis: how to decompose any process from its highest view (L0) into the activities that make it up, and how deep to go.",
             "crumb": "How to See the Forest and the Trees (Part II): Activity Node Analysis",
-            "published": "2026-05-16",
+            "published": "2019-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "c43162605ab7"
+            "content_sha": "d5140f5a5774",
+            "published_label": "2019"
         },
         "article-forest-and-trees-3.html": {
             "type": "article",
             "index": true,
-            "title": "How to See the Forest and the Trees (Part III): ICOMs at Every Node - Jeffrey Benson",
-            "description": "ICOMs at every activity node. Learn how applying Inputs, Controls, Outputs, and Mechanisms across the decomposition tree shows how activities connect and where a process breaks down.",
+            "title": "Process Decomposition III: ICOMs at Every Node",
+            "description": "Apply Inputs, Controls, Outputs and Mechanisms at every node of the decomposition tree to see how activities connect and where a process breaks.",
             "crumb": "How to See the Forest and the Trees (Part III): ICOMs at Every Node",
-            "published": "2026-05-17",
+            "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "75b9c2ce1445"
+            "content_sha": "3199b91364d8",
+            "published_label": "2025"
         },
         "article-forest-and-trees-4.html": {
             "type": "article",
             "index": true,
-            "title": "How to See the Forest and the Trees (Part IV): SIPOC, Adding Accountability - Jeffrey Benson",
-            "description": "SIPOC: adding accountability to the process model. Learn who provides the inputs and who depends on the outputs, and why a traditional SIPOC stops at the top of the tree. Part IV of the functional process decomposition series.",
+            "title": "Process Decomposition IV: SIPOC and Accountability",
+            "description": "SIPOC adds accountability to the process model: who provides the inputs, who depends on the outputs, and why a traditional SIPOC stops at the top.",
             "crumb": "How to See the Forest and the Trees (Part IV): SIPOC, Adding Accountability",
-            "published": "2026-05-17",
+            "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "62a2df803f1f"
+            "content_sha": "814ad6cd09c9",
+            "published_label": "2025"
         },
         "article-forest-and-trees-5.html": {
             "type": "article",
             "index": true,
-            "title": "How to See the Forest and the Trees (Part V): The Combination - Jeffrey Benson",
-            "description": "The Combination: SIPOC + ICOM at every node. Apply both frameworks to every activity in the decomposition tree and capture the complete model in a single spreadsheet.",
+            "title": "Process Decomposition V: SIPOC + ICOM at Every Node",
+            "description": "Apply SIPOC and ICOM to every activity in the decomposition tree and capture the complete process model in a single spreadsheet.",
             "crumb": "How to See the Forest and the Trees (Part V): The Combination",
-            "published": "2026-05-17",
+            "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "cb3257ec4416"
+            "content_sha": "727226b3047f",
+            "published_label": "2025"
         },
         "article-forest-and-trees-6.html": {
             "type": "article",
             "index": true,
-            "title": "How to See the Forest and the Trees (Part VI): Value Stream Analysis - Jeffrey Benson",
-            "description": "Value Stream Analysis: collect five data points per activity to calculate Process Cycle Efficiency and Rolled Throughput Yield, two metrics that show where a process is losing time and quality.",
+            "title": "Process Decomposition VI: Value Stream Analysis",
+            "description": "Value Stream Analysis: five data points per activity give Process Cycle Efficiency and Rolled Throughput Yield, showing where time and quality leak.",
             "crumb": "How to See the Forest and the Trees (Part VI): Value Stream Analysis",
-            "published": "2026-05-17",
+            "published": "2025-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "0af7fb52da4e"
+            "content_sha": "330c96fe5237",
+            "published_label": "2025"
         },
         "article-forest-and-trees.html": {
             "type": "article",
             "index": true,
-            "title": "How to See the Forest and the Trees (Part I): The Context Diagram - Jeffrey Benson",
+            "title": "Process Decomposition I: The Context Diagram",
             "description": "An introduction to IDEF0 process modeling. Learn the Context Diagram and the ICOMs so you can see the full picture of any process before you redesign it.",
             "crumb": "How to See the Forest and the Trees (Part I): The Context Diagram",
-            "published": "2026-05-16",
+            "published": "2018-01-01",
             "series": "How to See the Forest and the Trees",
             "modified": "2026-11-25",
-            "content_sha": "1565b13adc66"
+            "content_sha": "438188ed3c99",
+            "published_label": "2018"
         },
         "article-gpo-building-team.html": {
             "type": "article",
             "index": true,
-            "title": "Building the Team: Senior, Lean, and AI-Native by Design | Jeffrey Benson",
+            "title": "Building a Process Excellence Team: Senior, Lean, AI-Native",
             "description": "Covering a large footprint doesn't require a large department. I'd build a senior, lean, AI-native team for leverage.",
             "crumb": "Building the Team: Senior, Lean, and AI-Native by Design",
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "7d6f3b13031d"
+            "content_sha": "bf8a62eacefb"
         },
         "article-gpo-earn-keep-ebitda.html": {
             "type": "article",
             "index": true,
-            "title": "Earn Your Keep in EBITDA: Committing to a Number | Jeffrey Benson",
+            "title": "Process Excellence in EBITDA: Committing to a Number",
             "description": "A process excellence function should return at least five times its fully loaded cost, and the number is there to keep it improving.",
             "crumb": "Earn Your Keep in EBITDA: Committing to a Number",
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "43e676467859"
+            "content_sha": "428e2ecaddf1"
         },
         "article-gpo-flagship.html": {
             "type": "article",
             "index": true,
-            "title": "Zero to One: Building a Process Excellence Function That Pays for Itself | Jeffrey Benson",
-            "description": "How would you build a zero-to-one Process Excellence and Global Process Ownership function inside a high-growth, private-equity-backed company? Let's look at the reasoning underneath.",
+            "title": "Zero to One: A Process Excellence Function That Pays",
+            "description": "How would you build a zero-to-one Process Excellence and Global Process Ownership function in a private-equity-backed company? The reasoning underneath.",
             "crumb": "Zero to One: Building a Process Excellence Function That Pays for Itself",
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "6881a8475bba"
+            "content_sha": "646dbee8d452"
         },
         "article-gpo-seams-leak-value.html": {
             "type": "article",
@@ -332,7 +339,7 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "5fa5034c73eb"
+            "content_sha": "bd3bf5d66922"
         },
         "article-gpo-service-before-standards.html": {
             "type": "article",
@@ -343,116 +350,117 @@
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "a629246ddc42"
+            "content_sha": "f73d037ec87f"
         },
         "article-gpo-validate-mandate.html": {
             "type": "article",
             "index": true,
-            "title": "Validate the Mandate: Diagnose the Problem Before You Design the Solution | Jeffrey Benson",
+            "title": "Validate the Mandate Before Designing the Solution",
             "description": "Resist the urge to deploy a plan before you've listened. I'd spend the first thirty days earning the right to build.",
             "crumb": "Validate the Mandate: Diagnose the Problem Before You Design the Solution",
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "a11412c8c700"
+            "content_sha": "3f15b6a533d1"
         },
         "article-gpo-what-gpo-owns.html": {
             "type": "article",
             "index": true,
-            "title": "What a Global Process Owner Owns: Standards, Handoffs and Measures | Jeffrey Benson",
+            "title": "What a Global Process Owner Owns | Jeffrey Benson",
             "description": "A GPO does not own operational headcount or budgets. A GPO owns the standards, the handoffs and the performance measures that govern how value flows.",
             "crumb": "What a Global Process Owner Owns: Standards, Handoffs and Measures",
             "published": "2026-06-22",
             "series": "How Would You Build It? (Process Excellence & GPO)",
             "modified": "2026-11-25",
-            "content_sha": "ce9aca16493b"
+            "content_sha": "70e038f92613"
         },
         "article-mathematics-of-morale.html": {
             "type": "article",
             "index": true,
-            "title": "The Mathematics of Morale - Jeffrey Benson",
-            "description": "Moving beyond averages to find the hidden capacity in your roster: how Force-to-Load gave Finance and Operations a shared language and surfaced $18M to $22M in capacity variance.",
+            "title": "The Mathematics of Morale: Force-to-Load Capacity",
+            "description": "Beyond averages: how Force-to-Load gave Finance and Operations a shared language for roster capacity and surfaced $18M to $22M in variance.",
             "crumb": "The Mathematics of Morale",
-            "published": "2026-05-16",
+            "published": "2025-01-01",
             "modified": "2026-11-25",
-            "content_sha": "20624be2e457"
+            "content_sha": "059c981309ce",
+            "published_label": "2023-2025"
         },
         "article-msa-appraiser-is-a-model.html": {
             "type": "article",
             "index": true,
-            "title": "What Changes When the Appraiser Is a Model | Jeffrey Benson",
-            "description": "An AI judge is cheap to run and expensive to trust. Why volume is not validation, how a small random human sample corrects the judge, the biases judges bring, and the rubric that could not see one category of work.",
+            "title": "What Changes When the Appraiser Is an AI Model",
+            "description": "An AI judge is cheap to run and expensive to trust: why volume is not validation, how a small human sample corrects it, and the biases judges bring.",
             "crumb": "What Changes When the Appraiser Is a Model",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "388b37aebf77"
+            "content_sha": "7efa56b84f34"
         },
         "article-msa-gage-is-a-person.html": {
             "type": "article",
             "index": true,
-            "title": "Your Gage Is a Person: Measurement System Analysis When the Work Is a Judgment Call | Jeffrey Benson",
-            "description": "Measurement System Analysis for claims, tickets, approvals and audits: why the gage is often a person, how an attribute agreement study works, and the prevalence trap that makes kappa read low.",
+            "title": "Your Gage Is a Person: MSA for Judgment Calls",
+            "description": "Measurement System Analysis for claims, tickets and approvals: when the gage is a person, how attribute agreement works, and why kappa can read low.",
             "crumb": "Your Gage Is a Person: Measurement System Analysis When the Work Is a Judgment Call",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "7a3729dbbd86"
+            "content_sha": "0608fca4a624"
         },
         "article-msa-keeping-it-under-control.html": {
             "type": "article",
             "index": true,
-            "title": "Keeping It Under Control: Control Charts, Error-Proofing and Control Plans for Transactional Work | Jeffrey Benson",
-            "description": "How to tell a real change from noise in claims, tickets and approvals, keep checking the people who make the calls, stop errors before they happen, and write a control plan the process owner can run.",
+            "title": "Control Charts and Control Plans for Transactional Work",
+            "description": "Tell real change from noise in claims, tickets and approvals, keep checking the people who make the calls, error-proof, and write a control plan.",
             "crumb": "Keeping It Under Control: Control Charts, Error-Proofing and Control Plans for Transactional Work",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "47104083d6a6"
+            "content_sha": "60729c49b4e3"
         },
         "article-msa-partly-automated-appraiser.html": {
             "type": "article",
             "index": true,
-            "title": "The Partly Automated Appraiser: Measurement System Analysis When Software Makes the Call | Jeffrey Benson",
-            "description": "Rules engines, scanners, routers and macros make calls in our processes and are rarely studied. How to test a software appraiser, and how to test a process where software and people share the work.",
+            "title": "MSA When Software Makes the Call | Jeffrey Benson",
+            "description": "Rules engines, scanners and routers make calls in our processes and are rarely studied. How to test a software appraiser and a shared human-software process.",
             "crumb": "The Partly Automated Appraiser: Measurement System Analysis When Software Makes the Call",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "3bb4cbefc6ff"
+            "content_sha": "a29a5b320881"
         },
         "article-msa-running-it-as-a-control.html": {
             "type": "article",
             "index": true,
-            "title": "Running It as a Control: Charts, Review Bands and Reaction Plans for an AI Judge | Jeffrey Benson",
-            "description": "Running an AI judge as a control: why one pass test is a snapshot, what to chart on a judge, how to size the band of cases sent to a person, reaction plans, and the changes that call for a re-study.",
+            "title": "Running an AI Judge as a Control: Charts and Reactions",
+            "description": "Running an AI judge as a control: what to chart, how to size the band of cases a person reviews, reaction plans, and when to re-study.",
             "crumb": "Running It as a Control: Charts, Review Bands and Reaction Plans for an AI Judge",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "dbbd90e0483b"
+            "content_sha": "6399d3b15ca3"
         },
         "article-msa-running-the-study.html": {
             "type": "article",
             "index": true,
-            "title": "Running an Attribute Agreement Study: I Re-Graded 60 of My Own Calls | Jeffrey Benson",
-            "description": "A real attribute agreement study, start to finish: drawing the sample, keeping it blind, computing agreement and kappa by hand, reading a result of 83%, and deciding what to fix.",
+            "title": "Attribute Agreement Study: I Re-Graded 60 of My Calls",
+            "description": "A real attribute agreement study start to finish: sampling, keeping it blind, agreement and kappa by hand, reading 83%, and deciding what to fix.",
             "crumb": "Running an Attribute Agreement Study: I Re-Graded 60 of My Own Calls",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "c175ebb8aac7"
+            "content_sha": "3b1fda51988c"
         },
         "article-msa-the-mapping.html": {
             "type": "article",
             "index": true,
-            "title": "The Mapping: Measurement System Analysis for an AI Judge | Jeffrey Benson",
-            "description": "An AI judge is an appraiser. Repeatability, reproducibility, bias and stability mapped onto AI evaluation, the stacked gage under every answer key, and why the 10% and 30% rule does not transfer.",
+            "title": "Measurement System Analysis for an AI Judge | Jeffrey Benson",
+            "description": "An AI judge is an appraiser: repeatability, reproducibility, bias and stability mapped to AI evaluation, and why the 10%/30% rule does not transfer.",
             "crumb": "The Mapping: Measurement System Analysis for an AI Judge",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-11-25",
-            "content_sha": "7802458ee9da"
+            "content_sha": "0787caf7348c"
         },
         "article-operator-method.html": {
             "type": "article",
@@ -462,7 +470,7 @@
             "crumb": "The Operator Method",
             "published": "2026-05-16",
             "modified": "2026-11-25",
-            "content_sha": "f9916af3ef57"
+            "content_sha": "2779fcb2f454"
         },
         "article-servant-leadership.html": {
             "type": "article",
@@ -472,24 +480,25 @@
             "crumb": "Six Practices of Servant Leadership",
             "published": "2026-05-16",
             "modified": "2026-11-25",
-            "content_sha": "fbad74cea257"
+            "content_sha": "35669ef551e4",
+            "published_label": "May 2026"
         },
         "articles.html": {
             "type": "section",
             "index": true,
-            "title": "The Operator’s Notebook: Frameworks & Reflections — Jeffrey Benson",
-            "description": "The Operator's Notebook: 33 articles on process improvement, change management, measurement and building AI systems.",
+            "title": "The Operator's Notebook: Articles | Jeffrey Benson",
+            "description": "Articles on process improvement, change management (ADKAR), measurement system analysis, process excellence and deterministic-first AI systems.",
             "og_title": "The Operator’s Notebook — Jeffrey Benson",
             "og_description": "33 articles on process improvement, change management, measurement and building AI systems.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/articles.png",
             "crumb": "The Operator’s Notebook: Frameworks & Reflections",
             "modified": "2026-11-25",
-            "content_sha": "24ebe1639070"
+            "content_sha": "7ae9b0436c42"
         },
         "cornerstone/index.html": {
             "type": "consulting",
             "index": true,
-            "title": "Cornerstone — Operations that hold",
+            "title": "Cornerstone Solutions | Operational Excellence Consulting",
             "description": "Cornerstone Solutions: operational excellence and transformation for leaders who want the change to last.",
             "modified": "2026-11-30",
             "content_sha": "507d5cab3abf"
@@ -523,7 +532,7 @@
         "first/first.html": {
             "type": "guide",
             "index": true,
-            "title": "Overview — AdoptiScope user guide",
+            "title": "AdoptiScope User Guide: Find Adoption Barriers",
             "description": "How to use AdoptiScope, the adoption-barrier diagnostic workbook built on the FIRST method.",
             "crumb": "Overview",
             "modified": "2026-09-23",
@@ -610,7 +619,7 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/fit-analyzer-map.png",
             "crumb": "Requirements Fit Analyzer: how it works",
             "modified": "2026-11-25",
-            "content_sha": "cfdba1298629"
+            "content_sha": "518ce6b3ba71"
         },
         "forester-presentation.html": {
             "type": "deep_dive",
@@ -625,7 +634,7 @@
             "type": "deep_dive",
             "index": true,
             "title": "Grading the Grader · Jeffrey Benson",
-            "description": "An AI grading exercise from my job-search pipeline: how it runs, what it found, and how the grades were checked against a blind audit and my own grades. November 3, 2026.",
+            "description": "An AI grading exercise from my job-search pipeline: how it runs, what it found, and how its grades were checked against a blind audit and my own.",
             "crumb": "Grading the Grader",
             "modified": "2026-11-03",
             "content_sha": "25eaaa77a735"
@@ -633,24 +642,24 @@
         "index.html": {
             "type": "home",
             "index": true,
-            "title": "Jeffrey Benson — Operational Excellence & Business Transformation, Lean Six Sigma Black Belt, Applied AI",
-            "description": "I improve how operations run: I find why a process underperforms, redesign it with the people who do the work, and measure the result. $61M realized expense savings, cycle time down 82%, procedural errors down 86%, attrition 50% to 1%. Lean Six Sigma Black Belt, now applying AI to the same work.",
+            "title": "Jeffrey Benson | Operational Excellence & Applied AI",
+            "description": "I find why a process underperforms, redesign it with the people who do the work, and measure the result. Lean Six Sigma Black Belt building applied AI.",
             "og_title": "Jeffrey Benson — I improve how operations run.",
             "og_description": "Operational Excellence & Business Transformation · Lean Six Sigma Black Belt · Applied AI. $61M realized savings, 15 to 500 servers a week, procedural errors down 86%, attrition 50% to 1%, $18–22M of hidden capacity.",
             "image": "https://bensonjt.github.io/profile/img/og-card.png?v=20261121",
             "modified": "2026-12-05",
-            "content_sha": "e94e970dd70c"
+            "content_sha": "6240c9fdaad5"
         },
         "method.html": {
             "type": "section",
             "index": true,
-            "title": "Approach — Jeffrey Benson",
-            "description": "How Jeffrey Benson breaks down an unfamiliar process or ambiguous problem: functional decomposition, ICOM at every node, five steps from problem to handoff, and six leadership principles backed by colleagues.",
+            "title": "Process Improvement Approach | Jeffrey Benson",
+            "description": "How I break down an unfamiliar process: functional decomposition, ICOM at every node, five steps from problem to handoff, and six leadership principles.",
             "og_description": "Break the problem down, measure it, redesign it, and hand it off. Plus six leadership principles, each backed by a colleague.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/method.png?v=20261120",
             "crumb": "Approach",
             "modified": "2026-11-25",
-            "content_sha": "835565f332c1"
+            "content_sha": "9db75ac706fa"
         },
         "my-presentation.html": {
             "type": "deep_dive",
@@ -676,13 +685,13 @@
         "systems.html": {
             "type": "section",
             "index": true,
-            "title": "Systems — Jeffrey Benson",
+            "title": "AI and Data Systems | Jeffrey Benson",
             "description": "Eight AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
             "og_description": "One captured model, 6 industry standard diagram languages, 35 metrics across 6 stakeholder lenses.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/systems.png?v=20261120",
             "crumb": "Systems",
             "modified": "2026-12-05",
-            "content_sha": "074cc244c6a6"
+            "content_sha": "30bb79ffe88b"
         },
         "terms.html": {
             "type": "legal",
@@ -710,13 +719,13 @@
         "work.html": {
             "type": "section",
             "index": true,
-            "title": "Results — Jeffrey Benson",
-            "description": "Nine Verizon projects, 1997–2025, each with the situation, obstacle, action and measured result: $61M realized on a $40M case, 15 to 500+ servers a week, $18–22M of hidden capacity, attrition 50% to 1%.",
+            "title": "Operational Excellence Results | Jeffrey Benson",
+            "description": "Nine Verizon projects, 1997–2025, each with the situation, obstacle, action and measured result, from $61M realized savings to attrition cut from 50% to 1%.",
             "og_description": "Nine projects across 30+ years: situation, obstacle, action and measured result for each.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/work.png?v=20261120",
             "crumb": "Results",
             "modified": "2026-12-05",
-            "content_sha": "9eb6b45982b4"
+            "content_sha": "3fc4b626f298"
         }
     }
 }
