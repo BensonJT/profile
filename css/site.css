@@ -1979,6 +1979,32 @@ body {
 .tl__hint + .tl__group {
     margin-top: 0;
 }
+/* Systems page head: latest certificate in a right column (about a third of the width);
+   stacks under the lede, smaller, on narrow screens. */
+.cert-badge {
+    margin: var(--s-8) 0 0;
+    max-width: 280px;
+}
+.cert-badge .fig__frame {
+    border-color: transparent;
+    cursor: zoom-in;
+}
+.cert-badge .fig__frame img {
+    min-width: 0;
+    width: 100%;
+}
+@media (min-width: 900px) {
+    .page-head--badge {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: var(--s-12);
+        align-items: start;
+    }
+    .cert-badge {
+        margin-top: var(--s-6);
+        max-width: none;
+    }
+}
 .cert {
     margin-top: var(--s-4);
     font-size: var(--t-sm);
