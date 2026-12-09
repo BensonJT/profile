@@ -7,7 +7,7 @@
         <title>AI and Data Systems | Jeffrey Benson</title>
         <meta
             name="description"
-            content="Eight AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model."
+            content="Nine AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model."
         />
         <link rel="canonical" href="https://bensonjt.github.io/profile/systems.html" />
         <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -30,14 +30,14 @@
                         "@id": "https://bensonjt.github.io/profile/systems.html#page",
                         "url": "https://bensonjt.github.io/profile/systems.html",
                         "name": "AI and Data Systems | Jeffrey Benson",
-                        "description": "Eight AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
+                        "description": "Nine AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
                         "isPartOf": {
                             "@id": "https://bensonjt.github.io/profile/#website"
                         },
                         "author": {
                             "@id": "https://bensonjt.github.io/profile/#person"
                         },
-                        "dateModified": "2026-12-07",
+                        "dateModified": "2026-12-09",
                         "inLanguage": "en"
                     },
                     {
@@ -113,7 +113,7 @@
                     <p class="eyebrow">Systems</p>
                     <h1>AI and data systems I have built.</h1>
                     <p class="lede">
-                        Eight systems, each built with AI and most running AI inside: as developer, research partner,
+                        Nine systems, each built with AI and most running AI inside: as developer, research partner,
                         agent or judge. The method is the same every time: model the process first, let code do
                         everything with one right answer, and keep a person accountable for every decision.
                     </p>
@@ -177,6 +177,13 @@
                         <span class="tl__why">AI writes fluent errors, and one wrong quotation undermines a whole lesson.</span>
                         <span class="tl__num">40+ assets per lesson</span>
                     </button>
+                    <button class="tl__stop" role="tab" data-period="site-audit">
+                        <span class="tl__when">Client deliverable, in testing</span>
+                        <span class="tl__what">Site Audit</span>
+                        <span class="tl__is">An audit of how well a website ranks in search and gets cited by AI answer engines.</span>
+                        <span class="tl__why">AI writes confident audits from memory, and nobody can trace where the scores came from.</span>
+                        <span class="tl__num">66 checks; 0 scores written by AI</span>
+                    </button>
 
                 </div>
                 <p class="tl__group">Built for my own work</p>
@@ -206,7 +213,7 @@
                     </button>
                 </div>
                 <div class="tl__bar">
-                    <button class="tl__all" data-period="all">Show all eight systems</button>
+                    <button class="tl__all" data-period="all">Show all nine systems</button>
                 </div>
             </div>
         </section>
@@ -1282,6 +1289,88 @@
                                 </p>
                             </div>
 </div>
+</details>
+</div>
+                </div>
+            </article>
+            <article class="role" id="site-audit" data-period="site-audit">
+                <div class="role__head">
+                    <div>
+                        <h3 class="role__title">Site Audit</h3>
+                        <p class="role__where">Agentic workflow, Claude skill, client deliverable &middot; in testing with an agency partner</p>
+                    </div>
+                    <p class="role__when">2026 &ndash; present</p>
+                </div>
+                <div class="role__body">
+                    <dl class="soar">
+                        <div>
+                            <dt>Situation</dt>
+                            <dd>A digital marketing agency partner needed a repeatable way to show small businesses how they rank in Google and Bing and whether AI answer engines such as ChatGPT, Perplexity and Google AI Overviews cite them: a short report to win a prospect, and a full one for a paying client.</dd>
+                        </div>
+                        <div>
+                            <dt>Obstacle</dt>
+                            <dd>An AI model will write a convincing audit from memory, and common page-fetch tools strip the page&rsquo;s head, so schema and metadata checks fail when nothing is wrong. A report a client pays for needs every number traceable.</dd>
+                        </div>
+                        <div>
+                            <dt>Action</dt>
+                            <dd>Built with Claude Code as a portable Claude skill on the Deterministic First pattern. Python scripts save each page&rsquo;s raw HTML, test access as 20+ search and AI bots, score the 42 checks code can measure, and build the report, slide deck and PDFs. Claude works at two steps only: judging the other 24 checks from the saved pages and live engine tests, and writing the client story. Before anything is built, a validator rejects any score or count in Claude&rsquo;s text that doesn&rsquo;t match the data.</dd>
+                        </div>
+                        <div>
+                            <dt>Result</dt>
+                            <dd>One audit builds both the prospect report and the client report, in the agency&rsquo;s brand or mine, and every finding quotes the page it came from. Scores, grades, charts and layout are all code, so the same pages score the same way every time.</dd>
+                        </div>
+                    </dl>
+                    <dl class="outcomes">
+                        <div>
+                            <dt>66</dt>
+                            <dd>Checks across two scorecards: classic search (SEO) and AI answer engines (GEO)</dd>
+                        </div>
+                        <div>
+                            <dt>42 of 66</dt>
+                            <dd>Checks measured by code, with no AI involved</dd>
+                        </div>
+                        <div>
+                            <dt>0</dt>
+                            <dd>Scores written by Claude; a validator checks every number it writes</dd>
+                        </div>
+                    </dl>
+                    <figure class="share" aria-label="Share of code that calls an AI model: 0%">
+                        <p class="share__title">Where the AI runs, by lines of code</p>
+                        <div class="share__bar"><span class="share__det" style="width:100.0%"></span><span class="share__ai" style="width:0%"></span></div>
+                        <p class="share__legend"><span class="share__key share__key--det"></span>Deterministic code 100%<span class="share__key share__key--ai"></span>Calls an AI model 0%</p>
+                        <figcaption>Claude runs the skill and writes its judgments into a file the scripts check; no module calls a model. 0 of 12 modules make a model call.</figcaption>
+                    </figure>
+                    <p class="role__note">The same shape any team needs before AI writes a client deliverable: code computes the numbers, the model explains them, and a check stands between the two.</p>
+                    <p class="sys__links"><a href="site-audit-workflow.html">How it works</a> <a href="siteaudit/bensonjt.github.io_profile/bensonjt-client/index.html" target="_blank" rel="noopener">Report: this site</a> <a href="siteaudit/bensonjt.github.io_profile/bensonjt-client/deck.html" target="_blank" rel="noopener">Deck: this site</a> <a href="siteaudit/bensonacademy.com/bensonjt-client/index.html" target="_blank" rel="noopener">Report: Benson Academy</a> <a href="siteaudit/bensonacademy.com/bensonjt-client/deck.html" target="_blank" rel="noopener">Deck: Benson Academy</a> <a href="siteaudit/bensonacademy.com/bensonjt-prospect/index.html" target="_blank" rel="noopener">Prospect version</a> <a href="articles.html#series-agentic">Deterministic First</a></p>
+<div class="notes">
+<p class="notes__label">Builder&rsquo;s notes</p>
+<details class="note">
+<summary>How I built this</summary>
+<div class="note__body">
+<dl class="spec">
+<div>
+<dt>Problem</dt>
+<dd><strong>Search is no longer only Google.</strong> Small businesses now lose customers when AI answer engines can&rsquo;t read their site or cite a competitor instead, and most audit tools still score only classic search.</dd>
+</div>
+<div>
+<dt>Approach</dt>
+<dd><strong>Scripts measure, Claude judges, scripts build.</strong> Ten steps in three lanes: people choose the run and approve the result, Python does six steps, and Claude does two, both written into one file the scripts read next.</dd>
+</div>
+<div>
+<dt>Key decisions</dt>
+<dd><strong>Raw HTML, honest scoring, one handoff file.</strong>
+<ul class="spec__list"><li><strong>Raw HTML only.</strong> The crawler saves exactly what the server sends, so hidden schema and meta tags are read as they are.</li><li><strong>Bots tested twice.</strong> robots.txt can allow a bot that the firewall then blocks, so the crawler also fetches the home page as each bot.</li><li><strong>Not verified beats a guess.</strong> A check that can&rsquo;t be confirmed is marked Not verified and lowers the coverage figure instead of the score.</li><li><strong>Two report modes from one audit.</strong> A prospect who signs gets the client report without a second audit.</li></ul></dd>
+</div>
+<div>
+<dt>What went wrong</dt>
+<dd><strong>Long findings ran past the slide footer.</strong> The build now measures every slide in a browser, re-lays out the ones that overflow, and stops if they still don&rsquo;t fit.</dd>
+</div>
+<div>
+<dt>Next</dt>
+<dd><strong>Publishing and a portfolio view.</strong> Reports behind a password per client on the agency&rsquo;s server, and a dashboard over the overnight quick scan of a whole client list, ranked worst first.</dd>
+</div>
+</dl>
+<p class="sys__links"><a class="textlink" href="site-audit-workflow.html">How the pipeline works &rarr;</a></p></div>
 </details>
 </div>
                 </div>

@@ -693,16 +693,26 @@
         "resume.html": {
             "type": "redirect"
         },
+        "site-audit-workflow.html": {
+            "type": "deep_dive",
+            "index": true,
+            "title": "Site Audit: how the agentic workflow works | Jeffrey Benson",
+            "description": "How the Site Audit works: Python scripts crawl, score and build the reports, Claude judges evidence at two steps, and a validator checks every number.",
+            "og_description": "Scripts do the work. Claude makes the calls. A person decides what goes out.",
+            "crumb": "Site Audit: how it works",
+            "modified": "2026-12-09",
+            "content_sha": "6d90e7b10e9d"
+        },
         "systems.html": {
             "type": "section",
             "index": true,
             "title": "AI and Data Systems | Jeffrey Benson",
-            "description": "Eight AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
+            "description": "Nine AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
             "og_description": "One captured model, 6 industry standard diagram languages, 35 metrics across 6 stakeholder lenses.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/systems.png?v=20261120",
             "crumb": "Systems",
-            "modified": "2026-12-07",
-            "content_sha": "bcf4b429a40f"
+            "modified": "2026-12-09",
+            "content_sha": "7cf7b17dc42b"
         },
         "terms.html": {
             "type": "legal",
