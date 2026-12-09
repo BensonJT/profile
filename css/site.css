@@ -2143,3 +2143,59 @@ body {
 .spec__list li + li {
     margin-top: var(--s-2);
 }
+
+/* Systems: Site Audit example reports, one card per audited site (2026-12-09) */
+.examples {
+    margin-top: var(--s-8);
+}
+.examples__label {
+    font-size: var(--t-xs);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+    margin: 0 0 var(--s-3);
+}
+.examples__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--s-4);
+}
+.ex {
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: var(--s-4) var(--s-6);
+}
+.ex p {
+    margin: 0;
+}
+.ex .ex__site {
+    font-weight: 700;
+    font-size: var(--t-md);
+}
+.ex .ex__verdict {
+    font-size: var(--t-sm);
+    color: var(--fg-muted);
+    margin: var(--s-2) 0 var(--s-3);
+}
+.ex .ex__links {
+    display: flex;
+    gap: var(--s-4);
+    align-items: baseline;
+    margin-top: var(--s-1);
+    font-size: var(--t-sm);
+}
+.ex__kind {
+    width: 5.5em;
+    font-size: var(--t-xs);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+}
+.ex__links a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+.ex__links a:hover {
+    text-decoration: underline;
+}
