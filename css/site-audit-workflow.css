@@ -1,0 +1,450 @@
+/* ============================================================
+   site-audit-workflow.css: the Site Audit agentic workflow page
+   (site-audit-workflow.html). Copied from the siteaudit repo's
+   docs/agentic-workflow.html and recolored to the site palette:
+   olive = Python scripts, gold = Claude, clay = people.
+   Every class is prefixed aw- so nothing collides with site.css.
+   ============================================================ */
+
+.aw {
+    --aw-card: #fffdf7;
+    --aw-line: #d6cfba;
+    --aw-body: var(--n-700);
+    --aw-gold-soft: #f5ecd5;
+    --aw-clay-soft: #f6ebe3;
+    --aw-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+
+    background: var(--paper);
+    color: var(--aw-body);
+    padding-bottom: var(--s-16);
+}
+.aw h2 {
+    font-size: var(--t-2xl);
+    color: var(--ink);
+    margin-bottom: var(--s-2);
+}
+.aw h3 {
+    font-family: var(--font-text);
+    font-size: var(--t-md);
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.25;
+    color: var(--ink);
+}
+.aw a {
+    color: var(--gold-text);
+}
+.aw code {
+    font: 600 0.88em var(--aw-mono);
+    color: var(--ink);
+    background: var(--vellum);
+    border-radius: 4px;
+    padding: 1px 6px;
+    white-space: nowrap;
+}
+
+/* Head: extra room under the lede so the three stat cards can overlap it */
+.aw-head .page-head {
+    padding-bottom: var(--s-24);
+}
+.aw-head .hero__actions {
+    margin-top: var(--s-8);
+}
+
+.aw-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s-6);
+    margin-top: calc(-1 * var(--s-16));
+}
+.aw-card {
+    background: var(--aw-card);
+    border: 1px solid var(--aw-line);
+    border-radius: 12px;
+    padding: var(--s-6);
+}
+.aw-stat .aw-n {
+    font: 400 3.25rem/1 var(--font-display);
+    color: var(--olive);
+}
+.aw-stat .aw-n small {
+    font: 600 1.25rem var(--font-text);
+    color: var(--aw-body);
+}
+.aw-stat h3 {
+    margin: var(--s-3) 0 var(--s-2);
+}
+.aw-stat p {
+    margin: 0;
+    font-size: var(--t-sm);
+}
+.aw-stat.aw-scripts {
+    border-top: 6px solid var(--olive);
+}
+.aw-stat.aw-claude {
+    border-top: 6px solid var(--gold);
+}
+.aw-stat.aw-people {
+    border-top: 6px solid var(--clay-text);
+}
+
+section.aw-block {
+    padding: var(--s-12) 0 var(--s-2);
+}
+.aw-intro {
+    max-width: 800px;
+    margin: var(--s-1) 0 var(--s-6);
+}
+.aw-intro--after {
+    margin-top: var(--s-4);
+}
+
+/* Pipeline diagram */
+.aw-flowcard {
+    padding: var(--s-6) var(--s-6) var(--s-4);
+}
+svg.aw-flow {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.aw-d-num {
+    font: 700 12px var(--font-text);
+}
+.aw-d-title {
+    font: 600 15.5px var(--font-text);
+}
+.aw-d-sub {
+    font: 12.5px var(--font-text);
+}
+.aw-d-lane {
+    font: 600 14px var(--font-text);
+}
+.aw-d-lanesub {
+    font: 12.5px var(--font-text);
+}
+.aw-d-file {
+    font: 600 11.5px var(--aw-mono);
+}
+.aw-d-looplab {
+    font: 600 12.5px var(--font-text);
+}
+.aw-d-arrow {
+    fill: none;
+    stroke: #4a4b45;
+    stroke-width: 2;
+}
+.aw-d-loop {
+    fill: none;
+    stroke: #7a5e2e;
+    stroke-width: 2;
+    stroke-dasharray: 6 5;
+}
+.aw-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-4);
+    margin: var(--s-4) var(--s-1) 0;
+    font-size: var(--t-sm);
+}
+.aw-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-2);
+}
+.aw-sw {
+    width: 18px;
+    height: 14px;
+    border-radius: 4px;
+    display: inline-block;
+    border: 2px solid transparent;
+}
+.aw-sw.aw-s {
+    background: var(--olive);
+}
+.aw-sw.aw-c {
+    background: var(--gold);
+    border-color: #9c8250;
+}
+.aw-sw.aw-p {
+    background: var(--aw-card);
+    border-color: var(--olive);
+}
+
+.aw-grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s-6);
+}
+.aw-grid3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s-4);
+}
+
+/* Step table */
+.aw-table-wrap {
+    overflow-x: auto;
+}
+table.aw-steps {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--aw-card);
+    border: 1px solid var(--aw-line);
+    font-size: var(--t-sm);
+}
+.aw-steps th {
+    background: var(--olive);
+    color: var(--vellum);
+    font: 600 var(--t-xs) var(--font-text);
+    letter-spacing: 0.04em;
+    text-align: left;
+    padding: var(--s-3);
+}
+.aw-steps td {
+    padding: var(--s-3);
+    border-top: 1px solid var(--aw-line);
+    vertical-align: top;
+}
+.aw-steps td.aw-num {
+    font: 400 1.4rem var(--font-display);
+    color: var(--olive);
+    width: 36px;
+}
+.aw-steps td.aw-step b {
+    color: var(--ink);
+    font-size: var(--t-base);
+    display: block;
+}
+.aw-steps tr.aw-claude td {
+    background: var(--aw-gold-soft);
+}
+.aw-steps tr.aw-people td {
+    background: var(--aw-clay-soft);
+}
+.aw-who {
+    display: inline-block;
+    margin-top: var(--s-1);
+    font: 700 11px/1.9 var(--font-text);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+.aw-who.aw-s {
+    background: var(--olive);
+    color: #fff;
+}
+.aw-who.aw-c {
+    background: var(--gold);
+    color: var(--ink);
+}
+.aw-who.aw-p {
+    background: var(--clay-text);
+    color: #fff;
+}
+
+/* Where Claude's judgment comes in */
+.aw-junction {
+    border-top: 6px solid var(--gold);
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-3);
+}
+.aw-junction .aw-q {
+    color: var(--ink);
+    margin: 0;
+}
+.aw-junction ul {
+    margin: 0;
+    padding-left: 20px;
+}
+.aw-junction li {
+    margin: var(--s-1) 0;
+}
+.aw-label {
+    font: 600 var(--t-xs) var(--font-text);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold-text);
+    margin: var(--s-2) 0 0;
+}
+.aw-guard {
+    background: var(--vellum);
+    border-radius: 8px;
+    padding: var(--s-3) var(--s-4);
+    font-size: var(--t-sm);
+}
+
+/* The handoff file */
+.aw-contract {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--s-6);
+    align-items: start;
+}
+pre.aw-json {
+    margin: 0;
+    background: var(--ink);
+    color: var(--n-100);
+    border-radius: 12px;
+    padding: var(--s-6);
+    font: 13px/1.55 var(--aw-mono);
+    overflow: auto;
+}
+pre.aw-json .aw-k {
+    color: #fff;
+}
+.aw-pre-c {
+    color: var(--n-300);
+}
+.aw-pre-cl {
+    color: var(--gold-ink);
+}
+.aw-checks {
+    list-style: none;
+    margin: var(--s-2) 0 0;
+    padding: 0;
+}
+.aw-checks li {
+    padding: var(--s-2) 0 var(--s-2) 30px;
+    border-top: 1px solid var(--aw-line);
+    position: relative;
+    font-size: var(--t-sm);
+}
+.aw-checks li:first-child {
+    border-top: none;
+}
+.aw-checks li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 15px;
+    width: 14px;
+    height: 8px;
+    border-left: 3px solid var(--olive);
+    border-bottom: 3px solid var(--olive);
+    transform: rotate(-45deg);
+}
+
+.aw-why {
+    border-left: 6px solid var(--olive);
+}
+.aw-why p {
+    margin: var(--s-2) 0 0;
+}
+
+.aw-people-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s-4) var(--s-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.aw-people-list li {
+    background: var(--aw-card);
+    border: 1px solid var(--aw-line);
+    border-left: 6px solid var(--clay-text);
+    border-radius: 8px;
+    padding: var(--s-3) var(--s-4);
+    font-size: var(--t-sm);
+}
+.aw-people-list b {
+    color: var(--ink);
+    display: block;
+    margin-bottom: 2px;
+}
+
+.aw-recipe {
+    counter-reset: r;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--s-4);
+}
+.aw-recipe li {
+    counter-increment: r;
+    background: var(--aw-card);
+    border: 1px solid var(--aw-line);
+    border-radius: 12px;
+    padding: var(--s-4) var(--s-4) var(--s-6);
+    font-size: var(--t-sm);
+}
+.aw-recipe li::before {
+    content: counter(r);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--olive);
+    color: #fff;
+    font: 700 15px var(--font-text);
+    margin-bottom: var(--s-3);
+}
+.aw-recipe li.aw-c::before {
+    background: var(--gold);
+    color: var(--ink);
+}
+.aw-recipe li.aw-p::before {
+    background: var(--clay-text);
+}
+.aw-recipe b {
+    display: block;
+    color: var(--ink);
+    margin-bottom: var(--s-1);
+}
+
+.aw-closing {
+    background: var(--olive);
+    color: var(--vellum);
+    border-radius: 12px;
+    padding: var(--s-8);
+    margin-top: var(--s-6);
+}
+.aw-closing h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--t-xl);
+    color: #fff;
+}
+.aw-closing p {
+    margin: var(--s-2) 0 0;
+    font-size: var(--t-md);
+}
+.aw-note {
+    margin-top: var(--s-12);
+    padding-top: var(--s-6);
+    border-top: 1px solid var(--aw-line);
+    font-size: var(--t-xs);
+    color: var(--fg-muted);
+}
+
+@media (max-width: 900px) {
+    .aw-stats,
+    .aw-grid2,
+    .aw-grid3,
+    .aw-contract,
+    .aw-people-list {
+        grid-template-columns: 1fr;
+    }
+    .aw-recipe {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media print {
+    .aw-head .page-head {
+        padding-bottom: var(--s-8);
+    }
+    .aw-stats {
+        margin-top: var(--s-6);
+    }
+    section.aw-block {
+        break-inside: avoid;
+    }
+}

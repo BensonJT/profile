@@ -30,9 +30,10 @@ VAULT = Path("/mnt/c/Users/Jeffrey Benson/Documents/keystone")  # the vault (Ben
 # Updated 2026-11-22 to the systems.html cards as recounted 2026-11-19 (e7868f6). The page no longer states a
 # six-system total; PAGE_TOTAL is the sum of these six cards.
 # Updated 2026-11-24: Job Search 6 of 93 (classify.py and inbox_watch.py added), Benson Academy 3 of 142.
+# Updated 2026-12-09: Site Audit card added, 0 of 12 (siteaudit repo, skill/scripts/).
 PAGE = {"Meridian": (244, 3), "Forester": (470, 0), "Job Search": (93, 6), "AdoptiScope": (42, 0),
-        "Sheets Decomposer": (13, 0), "Benson Academy": (142, 3)}
-PAGE_TOTAL = (1004, 12)
+        "Sheets Decomposer": (13, 0), "Benson Academy": (142, 3), "Site Audit": (12, 0)}
+PAGE_TOTAL = (1016, 12)
 
 CODE = {".py", ".sh", ".ts", ".tsx", ".js", ".mjs"}
 SKIP = re.compile(
@@ -86,6 +87,8 @@ NOT_A_CALL = {
     "Benson Academy": {"gen_deck.py", "mdx_to_narration.py", "lesson_slides.py", "check_lesson.py", "robots.ts",
                        "Presentation.tsx", "audio_audit_status.py", "split_bsb_tables.py",
                        "tts_budget.py"},  # 2026-10-27: builds the client and paces requests; callers make them,
+    # read 2026-12-09: site_crawl.py names OpenAI and Anthropic only in the crawler bot user agents it tests
+    "Site Audit": {"site_crawl.py"},
 }
 
 
@@ -119,6 +122,7 @@ def systems():
         "AdoptiScope": code_files(HOME / "first", extra={"first", "githooks/pre-commit"}),
         "Sheets Decomposer": code_files(HOME / "code/sheets_decomposer", extra={"sd"}),
         "Benson Academy": abide_vault + faith + abide_repo + transcriber,
+        "Site Audit": code_files(HOME / "siteaudit"),
     }
 
 
