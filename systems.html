@@ -1341,7 +1341,7 @@
                         <figcaption>Claude runs the skill and writes its judgments into a file the scripts check; no module calls a model. 0 of 12 modules make a model call.</figcaption>
                     </figure>
                     <p class="role__note">The same shape any team needs before AI writes a client deliverable: code computes the numbers, the model explains them, and a check stands between the two.</p>
-                    <p class="sys__links"><a href="site-audit-workflow.html">How it works</a> <a href="siteaudit/bensonjt.github.io_profile/bensonjt-client/index.html" target="_blank" rel="noopener">Report: this site</a> <a href="siteaudit/bensonjt.github.io_profile/bensonjt-client/deck.html" target="_blank" rel="noopener">Deck: this site</a> <a href="siteaudit/bensonacademy.com/bensonjt-client/index.html" target="_blank" rel="noopener">Report: Benson Academy</a> <a href="siteaudit/bensonacademy.com/bensonjt-client/deck.html" target="_blank" rel="noopener">Deck: Benson Academy</a> <a href="siteaudit/bensonacademy.com/bensonjt-prospect/index.html" target="_blank" rel="noopener">Prospect version</a> <a href="articles.html#series-agentic">Deterministic First</a></p>
+                    <p class="sys__links"><a href="site-audit-workflow.html">How it works</a> <a href="siteaudit/bensonjt.github.io_profile/bensonjt-client/index.html" target="_blank" rel="noopener">Report: this site</a> <a href="siteaudit/bensonjt.github.io_profile/bensonjt-client/deck.html" target="_blank" rel="noopener">Deck: this site</a> <a href="siteaudit/bensonacademy.com/bensonjt-client/index.html" target="_blank" rel="noopener">Report: Benson Academy</a> <a href="siteaudit/bensonacademy.com/bensonjt-client/deck.html" target="_blank" rel="noopener">Deck: Benson Academy</a> <a href="siteaudit/bensonjt.github.io_profile/bensonjt-prospect/index.html" target="_blank" rel="noopener">Prospect report: this site</a> <a href="siteaudit/bensonacademy.com/bensonjt-prospect/index.html" target="_blank" rel="noopener">Prospect report: Benson Academy</a> <a href="articles.html#series-agentic">Deterministic First</a></p>
 <div class="notes">
 <p class="notes__label">Builder&rsquo;s notes</p>
 <details class="note">
@@ -1371,6 +1371,129 @@
 </div>
 </dl>
 <p class="sys__links"><a class="textlink" href="site-audit-workflow.html">How the pipeline works &rarr;</a></p></div>
+</details>
+<details class="note">
+<summary>What is automated</summary>
+<div class="note__body">
+<p>
+                                A full audit is one checklist that Claude works through in the skill, starting each
+                                script in order. Everything else runs with no model at all.
+                            </p>
+                            <dl class="spec">
+                                <div>
+                                    <dt>On demand: full audit</dt>
+                                    <dd>
+                                        Crawl, score, judge, render, write, validate, build. Every step reads and
+                                        writes files on disk, so any one of them can be rerun or checked on its own.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>Overnight: bulk quick scan</dt>
+                                    <dd>
+                                        A list of sites goes in and a ranked list comes out, worst AI visibility score
+                                        first, with no Claude involved. It resumes where it stopped, so only the
+                                        sites at the top earn a full audit.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>Guardrails</dt>
+                                    <dd>
+                                        The crawler is polite by default: an honest user agent, delays, retries that
+                                        respect the site&rsquo;s wait time, and a stop after five refusals. The builders
+                                        refuse to run until the validator says READY, and a slide that overflows
+                                        stops the build.
+                                    </dd>
+                                </div>
+                            </dl>
+                            <div class="callout">
+                                <p>
+                                    <strong>Planned, not built:</strong> monthly re-audits on a schedule, and reports
+                                    published behind a password for each client.
+                                </p>
+                            </div>
+</div>
+</details>
+<details class="note">
+<summary>How I evaluate it</summary>
+<div class="note__body">
+<dl class="spec">
+<div>
+<dt>When</dt>
+<dd>December 2026</dd>
+</div>
+<div>
+<dt>The lesson</dt>
+<dd><strong>An audit tool needs its own audit.</strong></dd>
+</div>
+<div>
+<dt>What I tested</dt>
+<dd>Full audits of my own sites (this one, Cornerstone and Benson Academy) and the agency&rsquo;s site before any client saw a report, reading every finding against the saved pages.</dd>
+</div>
+<div>
+<dt>Result</dt>
+<dd>The audits found bugs in the auditor, not the sites: a missing robots.txt read as no rules instead of allow-all, a page title picked up from inside an icon, one crawl overwriting another and sampling the wrong pages, and a re-score wiping fixes Claude had written. Each fix is pinned by a test, 67 in all.</dd>
+</div>
+<div>
+<dt>Then</dt>
+<dd>The validator now blocks the build until every score, grade and &ldquo;cited in k of N&rdquo; in Claude&rsquo;s text matches the data, and each check&rsquo;s weight rests on a dated, sourced review of the evidence.</dd>
+</div>
+<div>
+<dt>Carried forward</dt>
+<dd>Run it on sites I know before a client&rsquo;s, and mark what can&rsquo;t be confirmed Not verified, never a guess.</dd>
+</div>
+</dl>
+<p class="sys__links"><a class="textlink" href="article-agentic-workflows.html">Deterministic First &rarr;</a></p></div>
+</details>
+<details class="note">
+<summary>Documentation</summary>
+<div class="note__body">
+<p>
+                                A portable Claude skill for search (SEO) and AI answer engine (GEO) audits, in a private
+                                repository. The reports it built for my own sites are linked above.
+                            </p>
+                            <dl class="spec">
+                                <div>
+                                    <dt>How to run</dt>
+                                    <dd>
+                                        Install the skill folder in Claude and ask it to audit a site. Claude checks the
+                                        computer first, then runs the crawler, scoring and build in order;
+                                        <code>build.py</code> builds every output for a mode once the validator says
+                                        READY.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>Inputs</dt>
+                                    <dd>
+                                        A site address, a brand (neutral, the agency&rsquo;s or mine) and a mode:
+                                        prospect or client. The quick scan takes a CSV of sites.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>Outputs</dt>
+                                    <dd>
+                                        A self-contained report with charts and a filterable findings table, a slide
+                                        deck with speaker notes, PDFs with and without the notes, and for clients a
+                                        30/60/90-day roadmap and a findings CSV.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>Stack</dt>
+                                    <dd>
+                                        Python 3 standard library for the core; Node and Playwright, optional, for
+                                        rendered pages, Lighthouse, the slide-fit check and PDFs; Claude Code to build
+                                        it and a Claude skill to run it; 67 unittest cases.
+                                    </dd>
+                                </div>
+                            </dl>
+                            <div class="callout">
+                                <p>
+                                    <strong>Known limit:</strong> AI answers vary from run to run, so each question is
+                                    asked three or more times and reported as cited in k of N, and a crawler posing as
+                                    a bot can&rsquo;t reproduce firewall rules tied to the bot&rsquo;s real address, so a
+                                    pass means only that no block was detected.
+                                </p>
+                            </div>
+</div>
 </details>
 </div>
                 </div>
