@@ -1313,7 +1313,7 @@
                         </div>
                         <div>
                             <dt>Action</dt>
-                            <dd>Built with Claude Code as a portable Claude skill on the Deterministic First pattern. Python scripts save each page&rsquo;s raw HTML, test access as 20+ search and AI bots, score the 42 checks code can measure, and build the report, slide deck and PDFs. Claude works at two steps only: judging the other 24 checks from the saved pages and live engine tests, and writing the client story. Before anything is built, a validator rejects any score or count in Claude&rsquo;s text that doesn&rsquo;t match the data.</dd>
+                            <dd>Built with Claude Code as a portable Claude skill on the Deterministic First pattern. Python scripts save each page&rsquo;s raw HTML, test access as 20+ search and AI bots, score the 42 checks code can measure, and build the report, slide deck and PDFs. Claude runs the workflow as the agent and does the two steps in the middle that need judgment: scoring the other 24 checks from the saved pages and live engine tests, and writing the client story, both as structured JSON that the downstream scripts depend on. Before anything is built, a validator rejects any score or count in Claude&rsquo;s text that doesn&rsquo;t match the data.</dd>
                         </div>
                         <div>
                             <dt>Result</dt>
@@ -1338,7 +1338,7 @@
                         <p class="share__title">Where the AI runs, by lines of code</p>
                         <div class="share__bar"><span class="share__det" style="width:100.0%"></span><span class="share__ai" style="width:0%"></span></div>
                         <p class="share__legend"><span class="share__key share__key--det"></span>Deterministic code 100%<span class="share__key share__key--ai"></span>Calls an AI model 0%</p>
-                        <figcaption>Claude runs the skill and writes its judgments into a file the scripts check; no module calls a model. 0 of 13 modules make a model call.</figcaption>
+                        <figcaption>An agentic system with no model calls in its code: Claude is the agent that runs the modules, and its two judgment steps hand the scripts structured JSON they check before they build. 0 of 13 modules make a model call.</figcaption>
                     </figure>
                     <p class="role__note">The same shape any team needs before AI writes a client deliverable: code computes the numbers, the model explains them, and a check stands between the two.</p>
                     <div class="examples">
@@ -1371,20 +1371,20 @@
 </div>
 <div>
 <dt>Approach</dt>
-<dd><strong>Scripts measure, Claude judges, scripts build.</strong> Ten steps in three lanes: people choose the run and approve the result, Python does six steps, and Claude does two, both written into one file the scripts read next.</dd>
+<dd><strong>An agentic workflow: scripts measure, Claude judges, scripts build.</strong> Claude is the agent that runs the audit, working the skill&rsquo;s checklist and starting each script. Ten steps in three lanes: people choose the run and approve the result, Python does six steps, and Claude does the two in the middle that need judgment, scoring the checks code can&rsquo;t measure and writing the client story, as structured JSON the downstream scripts validate and build from.</dd>
 </div>
 <div>
 <dt>Key decisions</dt>
 <dd><strong>Raw HTML, honest scoring, one handoff file.</strong>
-<ul class="spec__list"><li><strong>Raw HTML only.</strong> The crawler saves exactly what the server sends, so hidden schema and meta tags are read as they are.</li><li><strong>Bots tested twice.</strong> robots.txt can allow a bot that the firewall then blocks, so the crawler also fetches the home page as each bot.</li><li><strong>Not verified beats a guess.</strong> A check that can&rsquo;t be confirmed is marked Not verified and lowers the coverage figure instead of the score.</li><li><strong>Two report modes from one audit.</strong> A prospect who signs gets the client report without a second audit.</li></ul></dd>
+<ul class="spec__list"><li><strong>Raw HTML only.</strong> The crawler saves exactly what the server sends, so hidden schema and meta tags are read as they are.</li><li><strong>Bots tested twice.</strong> robots.txt can allow a bot that the firewall then blocks, so the crawler also fetches the home page as each bot.</li><li><strong>Not verified beats a guess.</strong> A check that can&rsquo;t be confirmed is marked Not verified and lowers the coverage figure instead of the score.</li><li><strong>One handoff file.</strong> Claude writes its judgments and the client story into one structured JSON file, and the scripts check it before they build anything: the validator rejects a wrong number, and the builders never parse free text.</li><li><strong>Two report modes from one audit.</strong> A prospect who signs gets the client report without a second audit.</li></ul></dd>
 </div>
 <div>
 <dt>What went wrong</dt>
-<dd><strong>Long findings ran past the slide footer.</strong> The build now measures every slide in a browser, re-lays out the ones that overflow, and stops if they still don&rsquo;t fit.</dd>
+<dd><strong>Long findings ran past the slide footer.</strong> The build now measures every slide in a browser, re-lays out the ones that overflow, and stops if they still don&rsquo;t fit. <strong>Signed-in AI answers are personalized.</strong> Perplexity tailored its answers to my account, so citation tests now run signed out, and the report says which engines ran signed in.</dd>
 </div>
 <div>
 <dt>Next</dt>
-<dd><strong>Client publishing and a portfolio view.</strong> Publishing examples to a website is built (the reports below); next are reports behind a password per client on the agency&rsquo;s server, and a dashboard over the overnight quick scan of a whole client list, ranked worst first.</dd>
+<dd><strong>A portfolio view.</strong> A dashboard over the overnight quick scan of a whole client list, ranked worst first, and password-protected reports for each client.</dd>
 </div>
 </dl>
 <p class="sys__links"><a class="textlink" href="site-audit-workflow.html">How the pipeline works &rarr;</a></p></div>
@@ -1393,8 +1393,7 @@
 <summary>What is automated</summary>
 <div class="note__body">
 <p>
-                                A full audit is one checklist that Claude works through in the skill, starting each
-                                script in order. Everything else runs with no model at all.
+                                Claude runs a full audit as an agent: it works through the skill&rsquo;s checklist, starts each script in order, and writes its two judgment steps as structured JSON for the scripts that follow. Every other step is code with no model at all.
                             </p>
                             <dl class="spec">
                                 <div>
@@ -1417,8 +1416,7 @@
                                     <dd>
                                         The crawler is polite by default: an honest user agent, delays, retries that
                                         respect the site&rsquo;s wait time, and a stop after five refusals. The builders
-                                        refuse to run until the validator says READY, and a slide that overflows
-                                        stops the build.
+                                        refuse to run until the validator says READY, and a slide that still overflows after one automatic re-layout stops the build.
                                     </dd>
                                 </div>
                                 <div>
@@ -1455,7 +1453,7 @@
 </div>
 <div>
 <dt>Result</dt>
-<dd>The audits found bugs in the auditor, not the sites: a missing robots.txt read as no rules instead of allow-all, a page title picked up from inside an icon, one crawl overwriting another and sampling the wrong pages, and a re-score wiping fixes Claude had written. Each fix is pinned by a test, 67 in all.</dd>
+<dd>The audits found bugs in the auditor, not the sites: a missing robots.txt read as no rules instead of allow-all, a page title picked up from inside an icon, one crawl overwriting another and sampling the wrong pages, and a re-score wiping fixes Claude had written. Each fix is pinned by a test, 76 in all.</dd>
 </div>
 <div>
 <dt>Then</dt>
@@ -1505,7 +1503,7 @@
                                     <dd>
                                         Python 3 standard library for the core; Node and Playwright, optional, for
                                         rendered pages, Lighthouse, the slide-fit check and PDFs; Claude Code to build
-                                        it and a Claude skill to run it; 67 unittest cases.
+                                        it and a Claude skill to run it; 76 unittest cases.
                                     </dd>
                                 </div>
                             </dl>
@@ -1513,8 +1511,7 @@
                                 <p>
                                     <strong>Known limit:</strong> AI answers vary from run to run, so each question is
                                     asked three or more times and reported as cited in k of N, and a crawler posing as
-                                    a bot can&rsquo;t reproduce firewall rules tied to the bot&rsquo;s real address, so a
-                                    pass means only that no block was detected.
+                                    a bot can&rsquo;t reproduce firewall rules tied to the bot&rsquo;s real address, so a pass means only that no block was detected; and the engines&rsquo; answers change over time, so each report is dated and is not a standing guarantee.
                                 </p>
                             </div>
 </div>
