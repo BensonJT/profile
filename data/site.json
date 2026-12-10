@@ -103,7 +103,8 @@
             "description": "Control charts that show whether the AI judge in my job-search pipeline, and the nightly runs around it, stay steady from one test and one night to the next.",
             "crumb": "AI Builder: Control Charts",
             "modified": "2026-12-10",
-            "content_sha": "a987953b6b4c"
+            "content_sha": "a987953b6b4c",
+            "published": "2026-11-12"
         },
         "ai-builder-evaluation.html": {
             "type": "redirect"
@@ -124,7 +125,8 @@
             "description": "How banks measure and report the value of AI: an analysis of every US bank 10-K since 2015 and the 2025-2026 research on AI value, checked figure by figure.",
             "crumb": "AI Value in Banking",
             "modified": "2026-10-27",
-            "content_sha": "f365495b067c"
+            "content_sha": "f365495b067c",
+            "published": "2026-10-27"
         },
         "article-adkar-ability.html": {
             "type": "article",
@@ -511,8 +513,8 @@
             "index": true,
             "title": "Cornerstone Solutions | Operational Excellence Consulting",
             "description": "Cornerstone Solutions: operational excellence and transformation for leaders who want the change to last.",
-            "modified": "2026-12-05",
-            "content_sha": "6a442320fe4b"
+            "modified": "2026-12-10",
+            "content_sha": "8956e47012e0"
         },
         "cornerstone/privacy.html": {
             "type": "legal",
@@ -529,7 +531,8 @@
             "description": "Six Sigma quality analysis of a healthcare claims migration (CMS synthetic data): the averages pass, the detail does not. Recommendation: do not proceed as is.",
             "crumb": "Data Migration Quality Analysis",
             "modified": "2026-11-19",
-            "content_sha": "047f13f43c47"
+            "content_sha": "047f13f43c47",
+            "published": "2026-10-27"
         },
         "first/build.html": {
             "type": "guide",
@@ -630,7 +633,8 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/fit-analyzer-map.png",
             "crumb": "Requirements Fit Analyzer: how it works",
             "modified": "2026-11-25",
-            "content_sha": "12129d8e535e"
+            "content_sha": "12129d8e535e",
+            "published": "2026-10-30"
         },
         "forester-presentation.html": {
             "type": "deep_dive",
@@ -639,7 +643,8 @@
             "description": "Forester, a process-modeling application: the idea, what is shipped today, and what is planned. November 2026.",
             "crumb": "Forester",
             "modified": "2026-11-19",
-            "content_sha": "ddc37518040d"
+            "content_sha": "ddc37518040d",
+            "published": "2026-10-27"
         },
         "grading-presentation.html": {
             "type": "deep_dive",
@@ -648,7 +653,8 @@
             "description": "An AI grading exercise from my job-search pipeline: how it runs, what it found, and how its grades were checked against a blind audit and my own.",
             "crumb": "Grading the Grader",
             "modified": "2026-11-03",
-            "content_sha": "fa4014062cf3"
+            "content_sha": "fa4014062cf3",
+            "published": "2026-10-27"
         },
         "index.html": {
             "type": "home",
@@ -679,7 +685,8 @@
             "description": "Where my experience fits the job market: six slides from my job-search pipeline, snapshot of December 3, 2026.",
             "crumb": "Volume vs Fit",
             "modified": "2026-12-10",
-            "content_sha": "85902f8da358"
+            "content_sha": "85902f8da358",
+            "published": "2026-10-27"
         },
         "privacy.html": {
             "type": "legal",
@@ -701,7 +708,8 @@
             "og_description": "Scripts do the work. Claude makes the calls. A person decides what goes out.",
             "crumb": "Site Audit: how it works",
             "modified": "2026-12-09",
-            "content_sha": "6d90e7b10e9d"
+            "content_sha": "6d90e7b10e9d",
+            "published": "2026-12-09"
         },
         "systems.html": {
             "type": "section",

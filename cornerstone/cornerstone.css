@@ -480,7 +480,12 @@ h2 {
     outline: 2px solid var(--accent);
     outline-offset: 4px;
 }
-.situation:last-child {
+.situations__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.situations__list > li:last-child > .situation {
     border-bottom: 1px solid rgba(240, 234, 214, 0.16);
 }
 .situation:hover {

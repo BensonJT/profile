@@ -147,8 +147,9 @@ def register(path, text, site):
     crumb = re.split(r"\s+[—|·-]\s+(?:Jeffrey Benson|AdoptiScope user guide)\s*$", entry["title"])[0]
     if crumb != entry["title"]:
         entry["crumb"] = crumb
-    if kind == "article":
+    if kind in ("article", "deep_dive"):
         entry["published"] = first_added(path)
+    if kind == "article":
         for prefix, series in site["identity"].get("series_by_prefix", {}).items():
             if path.startswith(prefix):
                 entry["series"] = series
@@ -313,11 +314,15 @@ def graph(path, page, pages, ident, mod):
                 "description": page.get("description", ""),
                 "isPartOf": {"@id": base + "#website"},
                 "author": {"@id": base + "#person"},
-                "dateModified": mod,
+                **({"datePublished": page["published"]} if page.get("published") else {}),
+                "dateModified": max(mod, page.get("published", mod)),
                 "inLanguage": "en",
             }
         )
     if kind == "consulting":
+        # The consulting front door names the site it belongs to, like the home page does.
+        nodes.append({"@type": "WebSite", "@id": base + "#website", "url": base, "name": ident["site_name"],
+                      "inLanguage": "en", "publisher": {"@id": base + "#person"}})
         nodes.append(org_node(ident))
         nodes.append(person_node(ident, True))
     else:
@@ -353,7 +358,7 @@ def block(path, page, pages, ident, ind):
     if kind == "article":
         out.append(tag(ind, "meta", [("property", "article:published_time"), ("content", page["published"])]))
         out.append(tag(ind, "meta", [("property", "article:modified_time"), ("content", max(mod, page["published"]))]))
-    if kind == "home":
+    if kind in ("home", "consulting"):
         for name, key in (("google-site-verification", "google"), ("msvalidate.01", "bing")):
             if ident.get("verification", {}).get(key):
                 out.append(tag(ind, "meta", [("name", name), ("content", ident["verification"][key])]))
