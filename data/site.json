@@ -521,8 +521,8 @@
             "index": false,
             "title": "Privacy | Cornerstone",
             "description": "How the Cornerstone contact form handles the message you send.",
-            "modified": "2026-11-25",
-            "content_sha": "18baf7bc392a"
+            "modified": "2026-12-12",
+            "content_sha": "628b685df771"
         },
         "data-migration-presentation.html": {
             "type": "deep_dive",
