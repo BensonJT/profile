@@ -102,8 +102,8 @@
             "title": "AI Builder: Control Charts — Jeffrey Benson",
             "description": "Control charts that show whether the AI judge in my job-search pipeline, and the nightly runs around it, stay steady from one test and one night to the next.",
             "crumb": "AI Builder: Control Charts",
-            "modified": "2026-12-17",
-            "content_sha": "d097c79ecb45",
+            "modified": "2026-12-18",
+            "content_sha": "87f3c879456e",
             "published": "2026-11-12"
         },
         "ai-builder-evaluation.html": {
@@ -684,8 +684,8 @@
             "title": "Volume vs Fit · Jeffrey Benson",
             "description": "Where my experience fits the job market: six slides from my job-search pipeline, snapshot of December 3, 2026.",
             "crumb": "Volume vs Fit",
-            "modified": "2026-12-17",
-            "content_sha": "d1a747d757bf",
+            "modified": "2026-12-18",
+            "content_sha": "18b8470ceb50",
             "published": "2026-10-27"
         },
         "privacy.html": {
