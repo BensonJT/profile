@@ -28,8 +28,16 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parent.parent
+
+def iso_dt(day):
+    """A YYYY-MM-DD day as a full ISO 8601 datetime (noon US Eastern, with offset).
+    Google's ProfilePage check rejects a bare date in dateModified/dateCreated."""
+    d = datetime.date.fromisoformat(day[:10])
+    return datetime.datetime(d.year, d.month, d.day, 12, tzinfo=ZoneInfo("America/New_York")).isoformat()
+
+ROOT =Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "site.json"
 SITEMAP = ROOT / "sitemap.xml"
 WIDTH = 120  # .prettierrc printWidth
@@ -279,7 +287,7 @@ def graph(path, page, pages, ident, mod):
                 "description": page.get("description", ""),
                 "isPartOf": {"@id": base + "#website"},
                 "mainEntity": {"@id": base + "#person"},
-                "dateModified": mod,
+                "dateModified": iso_dt(mod),
             },
             person_node(ident, True),
             org_node(ident),
@@ -296,8 +304,8 @@ def graph(path, page, pages, ident, mod):
             "image": image_of(page, ident),
             "author": {"@id": base + "#person"},
             "publisher": {"@id": base + "#person"},
-            "datePublished": page["published"],
-            "dateModified": max(mod, page["published"]),
+            "datePublished": iso_dt(page["published"]),
+            "dateModified": iso_dt(max(mod, page["published"])),
             "inLanguage": "en",
             "isPartOf": {"@id": base + "#website"},
         }
@@ -314,8 +322,8 @@ def graph(path, page, pages, ident, mod):
                 "description": page.get("description", ""),
                 "isPartOf": {"@id": base + "#website"},
                 "author": {"@id": base + "#person"},
-                **({"datePublished": page["published"]} if page.get("published") else {}),
-                "dateModified": max(mod, page.get("published", mod)),
+                **({"datePublished": iso_dt(page["published"])} if page.get("published") else {}),
+                "dateModified": iso_dt(max(mod, page.get("published", mod))),
                 "inLanguage": "en",
             }
         )
@@ -356,8 +364,8 @@ def block(path, page, pages, ident, ind):
     out.append(tag(ind, "meta", [("property", "og:image"), ("content", image_of(page, ident))]))
     out.append(tag(ind, "meta", [("name", "twitter:card"), ("content", "summary_large_image")]))
     if kind == "article":
-        out.append(tag(ind, "meta", [("property", "article:published_time"), ("content", page["published"])]))
-        out.append(tag(ind, "meta", [("property", "article:modified_time"), ("content", max(mod, page["published"]))]))
+        out.append(tag(ind, "meta", [("property", "article:published_time"), ("content", iso_dt(page["published"]))]))
+        out.append(tag(ind, "meta", [("property", "article:modified_time"), ("content", iso_dt(max(mod, page["published"])))]))
     if kind in ("home", "consulting"):
         for name, key in (("google-site-verification", "google"), ("msvalidate.01", "bing")):
             if ident.get("verification", {}).get(key):
