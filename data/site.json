@@ -102,8 +102,8 @@
             "title": "AI Builder: Control Charts — Jeffrey Benson",
             "description": "Control charts that show whether the AI judge in my job-search pipeline, and the nightly runs around it, stay steady from one test and one night to the next.",
             "crumb": "AI Builder: Control Charts",
-            "modified": "2026-12-18",
-            "content_sha": "87f3c879456e",
+            "modified": "2026-12-22",
+            "content_sha": "45fa9b1f34b6",
             "published": "2026-11-12"
         },
         "ai-builder-evaluation.html": {
