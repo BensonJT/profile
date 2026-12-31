@@ -202,8 +202,8 @@
             "crumb": "Agents: The Agent Calls the Code",
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
-            "modified": "2026-11-25",
-            "content_sha": "f8a04b6289ef"
+            "modified": "2026-12-31",
+            "content_sha": "af02017ad991"
         },
         "article-agentic-context.html": {
             "type": "article",
@@ -224,8 +224,8 @@
             "crumb": "Workflows: Code Owns the Path",
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
-            "modified": "2026-11-25",
-            "content_sha": "e02ddaa39b35"
+            "modified": "2026-12-31",
+            "content_sha": "fc524cc7054f"
         },
         "article-automate-mess.html": {
             "type": "article",
@@ -439,8 +439,8 @@
             "crumb": "The Partly Automated Appraiser: Measurement System Analysis When Software Makes the Call",
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
-            "modified": "2026-11-25",
-            "content_sha": "61995534dfa9"
+            "modified": "2026-12-31",
+            "content_sha": "f5b75ce2cb4e"
         },
         "article-msa-running-it-as-a-control.html": {
             "type": "article",
@@ -506,15 +506,15 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/articles.png",
             "crumb": "The Operator’s Notebook: Frameworks & Reflections",
             "modified": "2026-12-31",
-            "content_sha": "aa0da7cc1184"
+            "content_sha": "97804721af6d"
         },
         "cornerstone/index.html": {
             "type": "consulting",
             "index": true,
             "title": "Cornerstone Solutions | Operational Excellence Consulting",
             "description": "Cornerstone Solutions: operational excellence and transformation for leaders who want the change to last.",
-            "modified": "2026-12-10",
-            "content_sha": "8956e47012e0"
+            "modified": "2026-12-31",
+            "content_sha": "c3fc5f4dea64"
         },
         "cornerstone/privacy.html": {
             "type": "legal",
@@ -674,8 +674,8 @@
             "og_title": "Jeffrey Benson — I improve how operations run.",
             "og_description": "Operational Excellence & Business Transformation · Lean Six Sigma Black Belt · Applied AI. $61M realized savings, 15 to 500 servers a week, procedural errors down 86%, attrition 50% to 1%, $18–22M of hidden capacity.",
             "image": "https://bensonjt.github.io/profile/img/og-card.png?v=20261121",
-            "modified": "2026-12-05",
-            "content_sha": "b393e4de56d0"
+            "modified": "2026-12-31",
+            "content_sha": "f46c61f2383e"
         },
         "method.html": {
             "type": "section",
@@ -725,12 +725,12 @@
             "type": "section",
             "index": true,
             "title": "AI and Data Systems | Jeffrey Benson",
-            "description": "Nine AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
+            "description": "Ten AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
             "og_description": "One captured model, 6 industry standard diagram languages, 35 metrics across 6 stakeholder lenses.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/systems.png?v=20261120",
             "crumb": "Systems",
-            "modified": "2026-12-09",
-            "content_sha": "f740db17caf1"
+            "modified": "2026-12-31",
+            "content_sha": "83c3bf0a97a4"
         },
         "terms.html": {
             "type": "legal",

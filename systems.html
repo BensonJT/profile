@@ -7,7 +7,7 @@
         <title>AI and Data Systems | Jeffrey Benson</title>
         <meta
             name="description"
-            content="Nine AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model."
+            content="Ten AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model."
         />
         <link rel="canonical" href="https://bensonjt.github.io/profile/systems.html" />
         <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -30,14 +30,14 @@
                         "@id": "https://bensonjt.github.io/profile/systems.html#page",
                         "url": "https://bensonjt.github.io/profile/systems.html",
                         "name": "AI and Data Systems | Jeffrey Benson",
-                        "description": "Nine AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
+                        "description": "Ten AI and data systems built since late 2025: what each solved, what it measured, how it was built, and how much of its code calls an AI model.",
                         "isPartOf": {
                             "@id": "https://bensonjt.github.io/profile/#website"
                         },
                         "author": {
                             "@id": "https://bensonjt.github.io/profile/#person"
                         },
-                        "dateModified": "2026-12-09T12:00:00-05:00",
+                        "dateModified": "2026-12-31T12:00:00-05:00",
                         "inLanguage": "en"
                     },
                     {
@@ -113,7 +113,7 @@
                     <p class="eyebrow">Systems</p>
                     <h1>AI and data systems I have built.</h1>
                     <p class="lede">
-                        Nine systems, each built with AI and most running AI inside: as developer, research partner,
+                        Ten systems, each built with AI and most running AI inside: as developer, research partner,
                         agent or judge. The method is the same every time: model the process first, let code do
                         everything with one right answer, and keep a person accountable for every decision.
                     </p>
@@ -153,6 +153,14 @@
                         <span class="tl__is">An AI-assisted stock research system for a private investor.</span>
                         <span class="tl__why">A client&rsquo;s overnight data run took 7 hours, and nobody knew where the time went.</span>
                         <span class="tl__num">Nightly run: 7 hours &rarr; 4</span>
+                    </button>
+
+                    <button class="tl__stop" role="tab" data-period="team-toolkit">
+                        <span class="tl__when">Client team, rolling out</span>
+                        <span class="tl__what">Team AI Toolkit</span>
+                        <span class="tl__is">Shared instructions, skills and scripts that help a digital marketing company&rsquo;s team use Claude the same way.</span>
+                        <span class="tl__why">Every person&rsquo;s AI starts from zero, so five people would teach it the same things five times.</span>
+                        <span class="tl__num">39 shared skills for a team of five</span>
                     </button>
 
                     <button class="tl__stop" role="tab" data-period="work-sample">
@@ -213,7 +221,7 @@
                     </button>
                 </div>
                 <div class="tl__bar">
-                    <button class="tl__all" data-period="all">Show all nine systems</button>
+                    <button class="tl__all" data-period="all">Show all ten systems</button>
                 </div>
             </div>
         </section>
@@ -1519,6 +1527,185 @@
 </div>
                 </div>
             </article>
+            <article class="role" id="team-toolkit" data-period="team-toolkit">
+                <div class="role__head">
+                    <div>
+                        <h3 class="role__title">Team AI Toolkit</h3>
+                        <p class="role__where">Shared context for a digital marketing company&rsquo;s team &middot; rolling out now</p>
+                    </div>
+                    <p class="role__when">December 2026 &ndash; present</p>
+                </div>
+                <div class="role__body">
+                    <dl class="soar">
+                        <div>
+                            <dt>Situation</dt>
+                            <dd>A digital marketing company looks after more than 100 client websites and sells AI phone and chat agents. The owner already had good AI instructions, but they lived on one computer, and a team of five, me included, needed to work the same way.</dd>
+                        </div>
+                        <div>
+                            <dt>Obstacle</dt>
+                            <dd>Every person&rsquo;s AI starts from zero, so five people would teach it the same things five times. Nobody on the client&rsquo;s team works with git (the tool that tracks changes to files), and a mistake on a live website reaches a client&rsquo;s customers.</dd>
+                        </div>
+                        <div>
+                            <dt>Action</dt>
+                            <dd>Built one shared toolkit with Claude Code. Claude reads a page of rules, then a router (a short list that matches each request to a skill), then only the skill the job needs. Scripts do the lookups, prices, backups and checks. A change to a live site starts as a dry run, takes a backup and waits for a person&rsquo;s yes. Claude also does the git work for everyone, and a second Claude with written rules reviews changes to the shared parts.</dd>
+                        </div>
+                        <div>
+                            <dt>Result</dt>
+                            <dd>The December work put an instant price quote live on the company&rsquo;s website and retrained its AI phone and chat receptionists. Four reports on every client website now run in about six minutes. The owner&rsquo;s computer is set up, and the rest of the team comes next. I also turned the ideas behind it into slides, so that the team learns why we work this way.</dd>
+                        </div>
+                    </dl>
+                    <dl class="outcomes">
+                        <div>
+                            <dt>39</dt>
+                            <dd>Shared skills in five areas: websites, AI agents, office work, teamwork and site audits</dd>
+                        </div>
+                        <div>
+                            <dt>~10%</dt>
+                            <dd>Of the toolkit&rsquo;s instructions loaded for a typical task</dd>
+                        </div>
+                        <div>
+                            <dt>353</dt>
+                            <dd>Code tests, all passing on December 31, 2026</dd>
+                        </div>
+                    </dl>
+                    <figure class="share" aria-label="Share of code that calls an AI model: 0%">
+                        <p class="share__title">Where the AI runs, by lines of code</p>
+                        <div class="share__bar"><span class="share__det" style="width:100.0%"></span><span class="share__ai" style="width:0%"></span></div>
+                        <p class="share__legend"><span class="share__key share__key--det"></span>Deterministic code 100%<span class="share__key share__key--ai"></span>Calls an AI model 0%</p>
+                        <figcaption>The scripts are code, and Claude is the agent that reads the skills and runs them. 0 of 84 modules make a model call.</figcaption>
+                    </figure>
+                    <p class="role__note">Any team can start this way: one shared place for what the team learns, scripts for the work with one right answer, and a person who approves what matters.</p>
+                    <p class="hero__actions"><a class="btn btn--primary" href="how-we-work-with-claude-presentation.html">See the slides: How we work with Claude</a></p>
+                    <p class="sys__links"><a href="article-agentic-context.html">How the context is loaded</a> <a href="articles.html#series-agentic">Deterministic First</a></p>
+<div class="notes">
+<p class="notes__label">Builder&rsquo;s notes</p>
+<details class="note">
+<summary>How I built this</summary>
+<div class="note__body">
+<dl class="spec">
+<div>
+<dt>Problem</dt>
+<dd><strong>Good know-how that lived on one computer.</strong> The owner had written strong skills for office work and for websites. Nobody else could use them, and each new person&rsquo;s AI would have started with nothing.</dd>
+</div>
+<div>
+<dt>Approach</dt>
+<dd><strong>Rules, routers, skills and scripts.</strong> Claude reads from the top down. It stops as soon as it has what the job needs, and anything with one right answer goes to a script.</dd>
+</div>
+<div>
+<dt>Key decisions</dt>
+<dd><strong>Make the safe way the easy way.</strong>
+<ul class="spec__list"><li><strong>One source for each fact.</strong> Prices live in one spreadsheet, and the website quote, the sales sheets and the pitch deck are all filled from it.</li><li><strong>Every kind of thing has a home.</strong> Know-how goes in the shared repository, passwords in a password manager, and finished work in the team&rsquo;s shared folder.</li><li><strong>One standard for skills.</strong> A script checks each skill&rsquo;s name, description, length and links.</li><li><strong>People keep four decisions.</strong> Loosening a safeguard, changing the reviewer&rsquo;s own rules, setting prices or promises, and anything with money, access or permanent deletion.</li></ul></dd>
+</div>
+<div>
+<dt>What went wrong</dt>
+<dd><strong>The first change went back for fixes.</strong> The reviewer&rsquo;s first job was the change that created it, and it sent the work back before approving it. <strong>A test failed on the owner&rsquo;s computer.</strong> It had passed on mine. I fixed it, and scripts now have to run on both Windows and Linux.</dd>
+</div>
+<div>
+<dt>Next</dt>
+<dd><strong>The rest of the team.</strong> Set up each person&rsquo;s computer, watch the first real jobs, and fix the skills where they get stuck.</dd>
+</div>
+</dl>
+</div>
+</details>
+<details class="note">
+<summary>What is automated</summary>
+<div class="note__body">
+                            <dl class="spec">
+                                <div>
+                                    <dt>When a session starts</dt>
+                                    <dd>
+                                        Checks run by themselves and tell Claude if a shared file, a sales sheet or
+                                        someone&rsquo;s unsaved work is out of step.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>On the website</dt>
+                                    <dd>
+                                        A visitor builds a quote, and the server works out every price again before the
+                                        email goes out.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>On request: client site reports</dt>
+                                    <dd>
+                                        Four reports cover waiting updates, site health, dates to watch and what every
+                                        site runs. Urgent findings can become tasks after a person approves the list.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>Guardrails</dt>
+                                    <dd>
+                                        Dry run first, then a backup, then a person&rsquo;s yes, with the undo steps
+                                        written down. We practice on a test site, never on a client&rsquo;s.
+                                    </dd>
+                                </div>
+                            </dl>
+</div>
+</details>
+<details class="note">
+<summary>How I evaluate it</summary>
+<div class="note__body">
+<dl class="spec">
+<div>
+<dt>When</dt>
+<dd>December 2026</dd>
+</div>
+<div>
+<dt>The lesson</dt>
+<dd><strong>Code gets tests. AI judgment gets evaluations.</strong></dd>
+</div>
+<div>
+<dt>What I tested</dt>
+<dd>The scripts have 353 code tests. For eight of the skills I also ran 24 practice sessions that could look but not change anything.</dd>
+</div>
+<div>
+<dt>Result</dt>
+<dd>In every practice session Claude picked the right skill and stopped to ask before a change. The sessions also showed three gaps. I fixed them, but I haven&rsquo;t run those sessions again.</dd>
+</div>
+<div>
+<dt>Not done yet</dt>
+<dd>Practice sessions are not a full AI evaluation. I haven&rsquo;t yet measured how often Claude&rsquo;s judgment matches a person&rsquo;s on this team&rsquo;s work.</dd>
+</div>
+</dl>
+<p class="sys__links"><a class="textlink" href="how-we-work-with-claude-presentation.html">How an AI evaluation works, in the slides &rarr;</a></p></div>
+</details>
+<details class="note">
+<summary>Documentation</summary>
+<div class="note__body">
+<p>A private repository, shared only with the client&rsquo;s team. The slides are a general version that any team can use.</p>
+                            <dl class="spec">
+                                <div>
+                                    <dt>How to run</dt>
+                                    <dd>
+                                        Open Claude Code in the toolkit&rsquo;s folder and ask in plain words. Claude
+                                        finds the skill, runs the steps, and asks for decisions and sign-offs.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>For a new person</dt>
+                                    <dd>
+                                        One setup script and two prompts prepare a Windows computer. Each person can also
+                                        build a voice guide from their own emails, so drafts sound like them.
+                                    </dd>
+                                </div>
+                                <div>
+                                    <dt>Stack</dt>
+                                    <dd>
+                                        Claude Code; Python 3, standard library only for the core; Node for the pricing
+                                        code; git and pull requests, run by Claude.
+                                    </dd>
+                                </div>
+                            </dl>
+                            <div class="callout">
+                                <p>
+                                    <strong>Known limit:</strong> the toolkit is new, and most of its use so far is mine. I will know more when the rest of the team works with it.
+                                </p>
+                            </div>
+</div>
+</details>
+</div>
+                </div>
+            </article>
             <article class="role" id="work-sample" data-period="work-sample">
                 <div class="role__head">
                     <div>
@@ -2065,7 +2252,7 @@
                         <p class="share__legend"><span class="share__key share__key--det"></span>Deterministic code 99.1%<span class="share__key share__key--ai"></span>Calls an AI model 0.9%</p>
                         <figcaption>The scripts are code. The AI is the agents that read the manual. 1 of 62 scripts make a model call.</figcaption>
                     </figure>
-<p class="sys__links"><a href="article-agentic-context.html">How the context is loaded</a></p>
+<p class="sys__links"><a href="article-agentic-context.html">How the context is loaded</a> <a href="how-we-work-with-claude-presentation.html">Slides: How we work with Claude</a></p>
 <div class="notes">
 <p class="notes__label">Builder&rsquo;s notes</p>
 <details class="note">
@@ -2091,7 +2278,7 @@
 </div>
 <div>
 <dt>Next</dt>
-<dd><strong>The same pattern, for a team.</strong> I would start with one router per domain and a single instruction file on day one, instead of growing into them.</dd>
+<dd><strong>The same pattern, for a team.</strong> I have started this with a client: see the <a href="systems.html#team-toolkit">Team AI Toolkit</a>. It began with one router per area and a single instruction file, instead of growing into them.</dd>
 </div>
 </dl>
 </div>
@@ -2349,6 +2536,7 @@
                             <li><a href="method.html">Approach</a></li>
                             <li><a href="systems.html">Systems</a></li>
                             <li><a href="articles.html">Articles</a></li>
+                            <li><a href="how-we-work-with-claude-presentation.html">AI in a team (slides)</a></li>
                             <li><a href="cornerstone/">Consulting</a></li>
                             <li><a href="first/first.html">AdoptiScope guide</a></li>
                         </ul>
