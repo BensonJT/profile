@@ -1304,17 +1304,6 @@
   <!-- CTA:END -->
 
   <script>
-    (function () {
-      var nav = document.querySelector('.site-nav');
-      function applyNavOffset() {
-        var h = nav.offsetHeight;
-        document.documentElement.style.scrollPaddingTop = h + 'px';
-        document.body.style.paddingTop = h + 'px';
-      }
-      applyNavOffset();
-      window.addEventListener('resize', applyNavOffset);
-    })();
-
     document.addEventListener('DOMContentLoaded', function () {
       var id = location.hash.slice(1);
       if (id && document.getElementById(id + '-articles')) toggleSeries(id);
