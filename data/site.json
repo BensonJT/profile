@@ -664,7 +664,7 @@
             "crumb": "How we work with Claude",
             "published": "2026-12-31",
             "modified": "2026-12-31",
-            "content_sha": "35ea9a389c3e"
+            "content_sha": "45c5b7412c8e"
         },
         "index.html": {
             "type": "home",
@@ -730,7 +730,7 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/systems.png?v=20261120",
             "crumb": "Systems",
             "modified": "2026-12-31",
-            "content_sha": "8b617825a44f"
+            "content_sha": "43e94ed2d9c2"
         },
         "terms.html": {
             "type": "legal",

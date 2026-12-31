@@ -102,6 +102,9 @@ h1,h2{font-family:'Instrument Serif','Iowan Old Style',Georgia,serif;font-weight
 .cover li::marker{color:var(--gold-text);font-weight:700}
 .cover a{color:inherit;text-decoration-color:#b9b3a2;text-underline-offset:4px}
 .cover a:hover{color:var(--gold-text)}
+.cover .watch{margin:-8px 0 20px}
+.cover .watch a{color:var(--gold-text);font-weight:600}
+.cover .watch a:hover{color:var(--olive)}
 .cover .copy{font-size:14px;margin:28px 0 0}
 .notes{background:var(--ink-2);border-top:1px solid rgba(240,234,214,.14);padding:24px clamp(20px,4vw,40px) 32px}
 .hide-notes .notes{display:none}
@@ -146,7 +149,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-ink);outline-o
 </head>
 <body>
 <main class="stage">
-<section class="slide" id="s1" aria-label="Slide 1: How we work with Claude"><div class="pic cover"><h1>How we work with Claude</h1><p>A very good assistant that can be wrong and sound sure of itself</p><ol><li><a href="#s2">Build scripts, don't just ask</a></li><li><a href="#s3">How do you know the AI is right?</a></li><li><a href="#s4">How an AI evaluation works</a></li><li><a href="#s5">The repo is our shared brain</a></li><li><a href="#s6">Small files and routers</a></li><li><a href="#s7">Where things live</a></li><li><a href="#s8">Every workflow ends on Google Drive</a></li><li><a href="#s9">Secrets never go in the chat</a></li><li><a href="#s10">Go slowly with access to client systems</a></li></ol><p class="copy">Copyright Jeffrey Benson 2027</p></div><div class="notes"><p class="notes-head">Notes &middot; 1 of 10</p><p class="notes-text">Claude is a very good assistant that can be wrong and sound sure of itself. These habits get the good work out of it and keep the mistakes small.</p></div></section>
+<section class="slide" id="s1" aria-label="Slide 1: How we work with Claude"><div class="pic cover"><h1>How we work with Claude</h1><p>A very good assistant that can be wrong and sound sure of itself</p><p class="watch"><a href="https://youtu.be/p04JsYKOhTU" target="_blank" rel="noopener">Watch the video (3 min)</a></p><ol><li><a href="#s2">Build scripts, don't just ask</a></li><li><a href="#s3">How do you know the AI is right?</a></li><li><a href="#s4">How an AI evaluation works</a></li><li><a href="#s5">The repo is our shared brain</a></li><li><a href="#s6">Small files and routers</a></li><li><a href="#s7">Where things live</a></li><li><a href="#s8">Every workflow ends on Google Drive</a></li><li><a href="#s9">Secrets never go in the chat</a></li><li><a href="#s10">Go slowly with access to client systems</a></li></ol><p class="copy">Copyright Jeffrey Benson 2027</p></div><div class="notes"><p class="notes-head">Notes &middot; 1 of 10</p><p class="notes-text">Claude is a very good assistant that can be wrong and sound sure of itself. These habits get the good work out of it and keep the mistakes small.</p></div></section>
 <section class="slide" id="s2" aria-label="Slide 2: Build scripts, don&#x27;t just ask"><div class="pic"><div class="wide"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="p01-t p01-d" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif">
 <title id="p01-t">Build scripts, don't just ask</title>
 <desc id="p01-d">Two paths. Asking Claude each time: it writes a throwaway script, results can differ, and the script is rebuilt next time. Script first: Claude builds a script with code tests, saves it in a skill in the repo, and gets the same result every time. Code gets tests. AI judgment gets evaluations.</desc>

@@ -51,10 +51,16 @@
 
     /* ---- Lightbox ----
      Any image inside a .fig__frame or .gallery opens in an overlay.
+     A framed image that is itself a link follows its link instead.
      Wide diagrams (BPMN is 4.4:1) open fit-to-screen, with a toggle to
      view at full size and pan. Closes on X, backdrop click, or Escape.
      Progressive: without JS the gallery links still open the file. */
-    var zoomables = document.querySelectorAll(".fig__frame img, .gallery img");
+    var zoomables = Array.prototype.filter.call(
+        document.querySelectorAll(".fig__frame img, .gallery img"),
+        function (el) {
+            return el.closest(".gallery") || !el.closest("a");
+        }
+    );
     if (zoomables.length) {
         var box = document.createElement("div");
         box.className = "lb";
