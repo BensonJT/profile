@@ -203,7 +203,7 @@
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-12-31",
-            "content_sha": "af02017ad991"
+            "content_sha": "f498a48dba6b"
         },
         "article-agentic-context.html": {
             "type": "article",
@@ -214,7 +214,7 @@
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-12-31",
-            "content_sha": "8e39cd395338"
+            "content_sha": "64296e6bc0e7"
         },
         "article-agentic-workflows.html": {
             "type": "article",
@@ -225,7 +225,7 @@
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
             "modified": "2026-12-31",
-            "content_sha": "fc524cc7054f"
+            "content_sha": "2081b504901b"
         },
         "article-automate-mess.html": {
             "type": "article",
@@ -440,7 +440,7 @@
             "published": "2026-11-11",
             "series": "The Measurement Series: Grading the Graders",
             "modified": "2026-12-31",
-            "content_sha": "f5b75ce2cb4e"
+            "content_sha": "dc7d5b12d66c"
         },
         "article-msa-running-it-as-a-control.html": {
             "type": "article",
@@ -506,7 +506,7 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/articles.png",
             "crumb": "The Operator’s Notebook: Frameworks & Reflections",
             "modified": "2026-12-31",
-            "content_sha": "97804721af6d"
+            "content_sha": "d1d5b062538c"
         },
         "cornerstone/index.html": {
             "type": "consulting",
@@ -514,7 +514,7 @@
             "title": "Cornerstone Solutions | Operational Excellence Consulting",
             "description": "Cornerstone Solutions: operational excellence and transformation for leaders who want the change to last.",
             "modified": "2026-12-31",
-            "content_sha": "c3fc5f4dea64"
+            "content_sha": "05ef2f211b3d"
         },
         "cornerstone/privacy.html": {
             "type": "legal",
@@ -664,7 +664,7 @@
             "crumb": "How we work with Claude",
             "published": "2026-12-31",
             "modified": "2026-12-31",
-            "content_sha": "4bd60d25bb3e"
+            "content_sha": "35ea9a389c3e"
         },
         "index.html": {
             "type": "home",
@@ -675,7 +675,7 @@
             "og_description": "Operational Excellence & Business Transformation · Lean Six Sigma Black Belt · Applied AI. $61M realized savings, 15 to 500 servers a week, procedural errors down 86%, attrition 50% to 1%, $18–22M of hidden capacity.",
             "image": "https://bensonjt.github.io/profile/img/og-card.png?v=20261121",
             "modified": "2026-12-31",
-            "content_sha": "f46c61f2383e"
+            "content_sha": "1f2d0054f5de"
         },
         "method.html": {
             "type": "section",
@@ -730,7 +730,7 @@
             "image": "https://bensonjt.github.io/profile/img/li-cards/systems.png?v=20261120",
             "crumb": "Systems",
             "modified": "2026-12-31",
-            "content_sha": "9cd2fac79dcd"
+            "content_sha": "977f8fda2325"
         },
         "terms.html": {
             "type": "legal",

@@ -134,8 +134,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-ink);outline-o
   .js .pic .wide,.js .pic .wide svg{height:100%}
   .notes{border-top:0;border-left:1px solid rgba(240,234,214,.14);overflow:auto;padding:36px 28px}
 }
-@media (max-width:999px){.hint{display:none}.bar a{margin-left:auto}.wide{display:none}.tall{display:block;max-width:680px;margin:0 auto}.tall svg+svg{border-top:8px solid #0e100d}}
-@media (max-width:700px){.bar{gap:10px;padding:0 10px}.cover{border-left-width:12px}}
+@media (max-width:999px){.hint{display:none}.bar .home{margin-left:auto}.wide{display:none}.tall{display:block;max-width:680px;margin:0 auto}.tall svg+svg{border-top:8px solid #0e100d}}
+@media (max-width:700px){.bar{gap:10px;padding:0 10px}.bar .lg{display:none}.bar .home{text-transform:capitalize}.cover{border-left-width:12px}}
 @media print{
   @page{size:1280px 1000px;margin:0}
   body{padding:0;background:none}
@@ -1173,7 +1173,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-ink);outline-o
 <nav class="bar" aria-label="Slides">
 <button type="button" data-go="-1">Back</button><span class="count" data-go="" aria-live="polite">1 / 10</span><button type="button" data-go="1">Next</button>
 <span class="hint">Arrow keys move &middot; N notes &middot; F full screen</span>
-<a href="how-we-work-with-claude-presentation.pdf" download>Download the PDF</a>
+<a class="home" href="index.html"><span class="lg">Jeffrey Benson&rsquo;s </span>website</a>
+<a href="how-we-work-with-claude-presentation.pdf" download><span class="lg">Download the </span>PDF</a>
 </nav>
 <script>
 (function () {
