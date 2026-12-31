@@ -213,8 +213,8 @@
             "crumb": "Context: Load Only What the Step Needs",
             "published": "2026-11-12",
             "series": "Deterministic First: Agentic Systems",
-            "modified": "2026-11-25",
-            "content_sha": "832798410db9"
+            "modified": "2026-12-31",
+            "content_sha": "8e39cd395338"
         },
         "article-agentic-workflows.html": {
             "type": "article",
@@ -505,8 +505,8 @@
             "og_description": "33 articles on process improvement, change management, measurement and building AI systems.",
             "image": "https://bensonjt.github.io/profile/img/li-cards/articles.png",
             "crumb": "The Operator’s Notebook: Frameworks & Reflections",
-            "modified": "2026-12-05",
-            "content_sha": "dca9996cb5ed"
+            "modified": "2026-12-31",
+            "content_sha": "aa0da7cc1184"
         },
         "cornerstone/index.html": {
             "type": "consulting",
@@ -655,6 +655,16 @@
             "modified": "2026-11-03",
             "content_sha": "fa4014062cf3",
             "published": "2026-10-27"
+        },
+        "how-we-work-with-claude-presentation.html": {
+            "type": "deep_dive",
+            "index": true,
+            "title": "How we work with Claude · Jeffrey Benson",
+            "description": "Nine ideas for working with Claude: tested scripts, shared context, careful access, and how an AI evaluation shows if the AI is right.",
+            "crumb": "How we work with Claude",
+            "published": "2026-12-31",
+            "modified": "2026-12-31",
+            "content_sha": "4bd60d25bb3e"
         },
         "index.html": {
             "type": "home",
